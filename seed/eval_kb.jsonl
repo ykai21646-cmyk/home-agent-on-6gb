@@ -1,0 +1,35 @@
+{"id": "k01", "lang": "zh", "model": null, "query": "门锁连续输错几次会被锁定", "expect_docs": ["lock-lockout"]}
+{"id": "k02", "lang": "zh", "model": null, "query": "强制锁定了怎么解锁", "expect_docs": ["lock-lockout"]}
+{"id": "k03", "lang": "zh", "model": "LIGHT1-vip", "query": "免扰模式下哪些方式能开门", "expect_docs": ["lock-modes"]}
+{"id": "k04", "lang": "zh", "model": "LIGHT1-vip", "query": "通道模式是什么", "expect_docs": ["lock-modes"]}
+{"id": "k05", "lang": "zh", "model": "LIGHT1-vip", "query": "人脸识别对身高有要求吗", "expect_docs": ["lock-face"]}
+{"id": "k06", "lang": "zh", "model": null, "query": "胁迫密码能设成人脸吗", "expect_docs": ["lock-duress"]}
+{"id": "k07", "lang": "zh", "model": null, "query": "没开云存储能看录像吗", "expect_docs": ["lock-cloud-video"]}
+{"id": "k08", "lang": "zh", "model": null, "query": "升级对电量有要求吗", "expect_docs": ["lock-upgrade"]}
+{"id": "k09", "lang": "zh", "model": "LIGHT1-vip", "query": "包裹卫士和包裹检测有什么区别", "expect_docs": ["lock-package"]}
+{"id": "k10", "lang": "zh", "model": "LIGHT1-vip", "query": "儿童出门检测怎么判断是儿童", "expect_docs": ["lock-child"]}
+{"id": "k11", "lang": "zh", "model": null, "query": "临时密码最多能生成几个", "expect_docs": ["lock-temp-password"]}
+{"id": "k12", "lang": "zh", "model": null, "query": "设备巡检多少钱", "expect_docs": ["vas-inspection"]}
+{"id": "k13", "lang": "zh", "model": null, "query": "电话提醒能加几个联系人", "expect_docs": ["vas-phone-call"]}
+{"id": "k14", "lang": "zh", "model": null, "query": "隐私模式开启时补光灯会亮吗", "expect_docs": ["ipc-privacy"]}
+{"id": "k15", "lang": "zh", "model": null, "query": "AI 提醒开了为什么收不到消息", "expect_docs": ["ipc-ai-reminder"]}
+{"id": "k16", "lang": "zh", "model": "国内K1-W", "query": "K1-W 为什么老是显示离线", "expect_docs": ["lock-oneway"]}
+{"id": "k17", "lang": "zh", "model": null, "query": "电池掉得特别快是怎么回事", "expect_docs": ["lock-power"]}
+{"id": "k18", "lang": "zh", "model": null, "query": "录像为什么只有 8 秒", "expect_docs": ["lock-cloud-video"]}
+{"id": "k19", "lang": "zh", "model": null, "query": "门锁一直响然后推送设备被破坏是什么意思", "expect_docs": ["lock-alarms"]}
+{"id": "k20", "lang": "zh", "model": null, "query": "高温报警是怎么回事", "expect_docs": ["lock-alarms"]}
+{"id": "k21", "lang": "zh", "model": "LIGHT1-vip", "query": "徘徊报警逗留时间能设成多少", "expect_docs": ["lock-loitering"]}
+{"id": "k22", "lang": "zh", "model": null, "query": "摄像机没电了还能开门吗", "expect_docs": ["lock-power"]}
+{"id": "k23", "lang": "zh", "model": null, "query": "刷脸开不了门怎么办", "expect_docs": ["lock-face"]}
+{"id": "k24", "lang": "zh", "model": null, "query": "省电模式下为什么不能远程看画面", "expect_docs": ["lock-power"]}
+{"id": "p01", "lang": "zh", "model": null, "query": "家里人都在的时候不想让保姆用密码进门", "expect_docs": ["lock-modes"]}
+{"id": "p02", "lang": "zh", "model": null, "query": "被坏人逼着开门怎么悄悄求救", "expect_docs": ["lock-duress"]}
+{"id": "p03", "lang": "zh", "model": null, "query": "快递放门口了能提醒我吗", "expect_docs": ["lock-package"]}
+{"id": "p04", "lang": "zh", "model": null, "query": "搬家这几天想让门一直开着", "expect_docs": ["lock-modes"]}
+{"id": "e01", "lang": "en", "model": null, "query": "How many wrong attempts before the lock locks me out", "expect_docs": ["en-lock-lockout"]}
+{"id": "e02", "lang": "en", "model": null, "query": "Do the lights stay on in privacy mode", "expect_docs": ["en-ipc-privacy"]}
+{"id": "e03", "lang": "en", "model": null, "query": "Why are my clips only 8 seconds", "expect_docs": ["en-cloud-video"]}
+{"id": "e04", "lang": "en", "model": null, "query": "How many temporary passwords can I create", "expect_docs": ["lock-temp-password"]}
+{"id": "n01", "lang": "zh", "model": null, "query": "今天上证指数多少点", "expect_docs": []}
+{"id": "n02", "lang": "zh", "model": null, "query": "门锁能防水吗，可以装在室外淋雨的地方吗", "expect_docs": []}
+{"id": "n03", "lang": "en", "model": null, "query": "What is the weather in Paris tomorrow", "expect_docs": []}

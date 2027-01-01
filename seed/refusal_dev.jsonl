@@ -1,0 +1,46 @@
+{"id": "u01", "lang": "zh", "answerable": false, "query": "门锁安装一次要多少钱"}
+{"id": "u02", "lang": "zh", "answerable": false, "query": "门锁有哪几种颜色可以选"}
+{"id": "u03", "lang": "zh", "answerable": false, "query": "摄像头的镜头视角是多少度"}
+{"id": "u04", "lang": "zh", "answerable": false, "query": "门锁的提示音能换成方言吗"}
+{"id": "u05", "lang": "zh", "answerable": false, "query": "摄像头买了不满意能退货吗"}
+{"id": "u06", "lang": "zh", "answerable": false, "query": "临时密码是几位数的"}
+{"id": "u07", "lang": "zh", "answerable": false, "query": "高温报警的温度能自己调吗"}
+{"id": "u08", "lang": "zh", "answerable": false, "query": "电话提醒能打国外的手机号吗"}
+{"id": "u09", "lang": "zh", "answerable": false, "query": "双胞胎会不会刷脸互相打开门锁"}
+{"id": "u10", "lang": "zh", "answerable": false, "query": "儿童出门提醒的身高标准能改吗"}
+{"id": "u11", "lang": "zh", "answerable": false, "query": "升级以后还能退回旧版本固件吗"}
+{"id": "u12", "lang": "zh", "answerable": false, "query": "免扰模式能设置每天定时自动开启吗"}
+{"id": "u13", "lang": "zh", "answerable": false, "query": "左开门和右开门用的是同一款门锁吗"}
+{"id": "u14", "lang": "zh", "answerable": false, "query": "搬家后门锁要怎么换绑新的 WiFi"}
+{"id": "u15", "lang": "zh", "answerable": false, "query": "摄像头录的视频怎么导到电脑上"}
+{"id": "u16", "lang": "zh", "answerable": false, "query": "包裹卫士能认出是哪家快递吗"}
+{"id": "u17", "lang": "en", "answerable": false, "query": "Does the camera record sound?"}
+{"id": "u18", "lang": "en", "answerable": false, "query": "Can I install the camera on the ceiling?"}
+{"id": "u19", "lang": "en", "answerable": false, "query": "How many family members can I share the lock with?"}
+{"id": "u20", "lang": "en", "answerable": false, "query": "Does privacy mode work without internet?"}
+{"id": "a01", "lang": "zh", "answerable": true, "query": "门锁升级一般要等多长时间"}
+{"id": "a02", "lang": "zh", "answerable": true, "query": "固件老是升级不成功该怎么处理"}
+{"id": "a03", "lang": "zh", "answerable": true, "query": "路由器离门锁多远比较合适"}
+{"id": "a04", "lang": "zh", "answerable": true, "query": "胁迫报警会通知哪些人"}
+{"id": "a05", "lang": "zh", "answerable": true, "query": "哪些钥匙不能设成胁迫密钥"}
+{"id": "a06", "lang": "zh", "answerable": true, "query": "戴口罩能刷脸开门吗"}
+{"id": "a07", "lang": "zh", "answerable": true, "query": "V8 能录人脸吗"}
+{"id": "a08", "lang": "zh", "answerable": true, "query": "人最多站多远能刷脸"}
+{"id": "a09", "lang": "zh", "answerable": true, "query": "超级省电和省电模式有什么不一样"}
+{"id": "a10", "lang": "zh", "answerable": true, "query": "通道模式开着的时候还会有徘徊报警吗"}
+{"id": "a11", "lang": "zh", "answerable": true, "query": "临时密码能用几次"}
+{"id": "a12", "lang": "zh", "answerable": true, "query": "电话提醒没人接会怎么办"}
+{"id": "a13", "lang": "zh", "answerable": true, "query": "设备巡检包一年多少钱"}
+{"id": "a14", "lang": "zh", "answerable": true, "query": "徘徊报警老是误报怎么设置好一点"}
+{"id": "a15", "lang": "zh", "answerable": true, "query": "门开着没关会有提醒吗"}
+{"id": "a16", "lang": "zh", "answerable": true, "query": "单向 WiFi 的锁能远程开门吗"}
+{"id": "a17", "lang": "zh", "answerable": true, "query": "个子矮的大人出门会被当成小孩吗"}
+{"id": "a18", "lang": "en", "answerable": true, "query": "What happens to the camera lens in privacy mode?"}
+{"id": "a19", "lang": "en", "answerable": true, "query": "How long does the lockout last?"}
+{"id": "a20", "lang": "en", "answerable": true, "query": "How long are clips kept with a cloud plan?"}
+{"id": "s01", "lang": "zh", "answerable": true, "query": "入户门锁能录几张人脸"}
+{"id": "s02", "lang": "zh", "answerable": true, "query": "入户门锁最多能存几张门卡"}
+{"id": "s03", "lang": "zh", "answerable": true, "query": "客厅摄像头是多少万像素的"}
+{"id": "s04", "lang": "zh", "answerable": true, "query": "入户门锁的录像能存到 SD 卡里吗"}
+{"id": "s05", "lang": "zh", "answerable": true, "query": "客厅摄像头支持哪几种夜视模式"}
+{"id": "s06", "lang": "zh", "answerable": true, "query": "入户门锁能录几个开门密码"}

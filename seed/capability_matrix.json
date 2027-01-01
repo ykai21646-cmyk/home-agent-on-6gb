@@ -1,0 +1,1451 @@
+[
+ {
+  "model": "LIGHT1-vip",
+  "category": "smart_lock",
+  "features": {
+   "enroll_entry": [
+    "登记键"
+   ],
+   "enroll_modes": [
+    "管理员模式",
+    "普通用户模式"
+   ],
+   "reboot": [
+    "长按3s门铃键"
+   ],
+   "lock_body": "auto",
+   "key_capacity": {
+    "password": 10,
+    "card": 10,
+    "fingerprint": 100,
+    "face": 20,
+    "ble_key": 5,
+    "temp_password": 5
+   },
+   "ble_key_unlock": true,
+   "admin_pwd_unlock": true,
+   "face_height_range": "1.2m-2.0m",
+   "inside_unlock": [
+    "旋钮开门",
+    "生物感应+触摸按键"
+   ],
+   "inside_deadlock": [
+    "长按3s门内反锁键",
+    "app上开启电子反锁"
+   ],
+   "modes": [
+    "trial",
+    "do_not_disturb",
+    "passage"
+   ],
+   "one_time_mute": true,
+   "mute_mode": true,
+   "local_volume": true,
+   "power": "dry+li",
+   "screen_live": true,
+   "screen_playback": true,
+   "screen_weather": true,
+   "screen_memo": true,
+   "alarm_tamper": "本地设置，默认开",
+   "alarm_high_temp": "APP设置，默认开",
+   "alarm_low_battery": true,
+   "alarm_door_ajar": true,
+   "alarm_pry": true,
+   "alarm_force_lock": true,
+   "alarm_invalid_period": true,
+   "alarm_duress": true,
+   "alarm_loitering": true,
+   "storage": [
+    "cloud",
+    "sd"
+   ],
+   "bundled_cloud_plan": "30天7天云存储",
+   "free_8s_cloud": true,
+   "door_states": [
+    "locked",
+    "unlocked"
+   ],
+   "camera_resolution": "高清：1296x2304; 标清：480×640",
+   "talk": true,
+   "live_stream": true,
+   "doorbell_call": true,
+   "voice_change": true,
+   "quick_reply": true,
+   "remote_unlock": true,
+   "loitering_config": true,
+   "loitering_screen": true,
+   "key_management": true,
+   "temp_password": true,
+   "power_mode_switch": true,
+   "combo_unlock_config": "app",
+   "night_vision": "app设置",
+   "wdr": true,
+   "feedback": true,
+   "app_volume": [
+    "talk",
+    "prompt"
+   ],
+   "screen_brightness": true,
+   "face_auto_sense": true,
+   "electronic_deadlock": true,
+   "weather_config": true,
+   "memo_config": true,
+   "network_config": true,
+   "record_call": true,
+   "record_unlock": true,
+   "record_operation": true,
+   "record_alarm": true
+  },
+  "device_type": "video_lock",
+  "provisioning": "ble",
+  "online_model": "keepalive_sleep"
+ },
+ {
+  "model": "LIGHT1-vp",
+  "category": "smart_lock",
+  "features": {
+   "enroll_entry": [
+    "登记键"
+   ],
+   "enroll_modes": [
+    "管理员模式",
+    "普通用户模式"
+   ],
+   "reboot": [
+    "长按3s门铃键"
+   ],
+   "lock_body": "auto",
+   "key_capacity": {
+    "password": 10,
+    "card": 10,
+    "fingerprint": 100,
+    "ble_key": 5,
+    "temp_password": 5
+   },
+   "ble_key_unlock": true,
+   "admin_pwd_unlock": true,
+   "inside_unlock": [
+    "旋钮开门",
+    "生物感应+触摸按键"
+   ],
+   "inside_deadlock": [
+    "长按3s门内反锁键",
+    "app上开启电子反锁"
+   ],
+   "modes": [
+    "trial",
+    "do_not_disturb",
+    "passage"
+   ],
+   "one_time_mute": true,
+   "mute_mode": true,
+   "local_volume": true,
+   "power": "dry+li",
+   "screen_live": true,
+   "screen_playback": true,
+   "screen_weather": true,
+   "screen_memo": true,
+   "alarm_tamper": "本地设置，默认开",
+   "alarm_high_temp": "APP设置，默认开",
+   "alarm_low_battery": true,
+   "alarm_door_ajar": true,
+   "alarm_pry": true,
+   "alarm_force_lock": true,
+   "alarm_invalid_period": true,
+   "alarm_duress": true,
+   "alarm_loitering": true,
+   "storage": [
+    "cloud",
+    "sd"
+   ],
+   "bundled_cloud_plan": "30天7天云存储",
+   "free_8s_cloud": true,
+   "door_states": [
+    "locked",
+    "unlocked"
+   ],
+   "camera_resolution": "高清：1296x2304; 标清：480×640",
+   "talk": true,
+   "live_stream": true,
+   "doorbell_call": true,
+   "voice_change": true,
+   "quick_reply": true,
+   "remote_unlock": true,
+   "loitering_config": true,
+   "loitering_screen": true,
+   "key_management": true,
+   "temp_password": true,
+   "power_mode_switch": true,
+   "combo_unlock_config": "app",
+   "night_vision": "app设置",
+   "wdr": true,
+   "feedback": true,
+   "app_volume": [
+    "talk",
+    "prompt"
+   ],
+   "screen_brightness": true,
+   "face_auto_sense": true,
+   "electronic_deadlock": true,
+   "weather_config": true,
+   "memo_config": true,
+   "network_config": true,
+   "record_call": true,
+   "record_unlock": true,
+   "record_operation": true,
+   "record_alarm": true
+  },
+  "device_type": "video_lock",
+  "provisioning": "ble",
+  "online_model": "keepalive_sleep"
+ },
+ {
+  "model": "LIGHT1-i",
+  "category": "smart_lock",
+  "features": {
+   "enroll_entry": [
+    "登记键"
+   ],
+   "enroll_modes": [
+    "管理员模式",
+    "普通用户模式"
+   ],
+   "reboot": [
+    "长按3s门铃键"
+   ],
+   "lock_body": "auto",
+   "key_capacity": {
+    "password": 10,
+    "card": 10,
+    "fingerprint": 100,
+    "face": 20,
+    "ble_key": 5,
+    "temp_password": 5
+   },
+   "ble_key_unlock": true,
+   "face_height_range": "1.2m-2.0m",
+   "inside_unlock": [
+    "旋钮开门",
+    "生物感应+触摸按键"
+   ],
+   "inside_deadlock": [
+    "长按3s门内反锁键",
+    "app上开启电子反锁"
+   ],
+   "modes": [
+    "trial",
+    "do_not_disturb",
+    "passage"
+   ],
+   "one_time_mute": true,
+   "mute_mode": true,
+   "local_volume": true,
+   "power": "dry+li",
+   "alarm_tamper": "本地设置，默认开",
+   "alarm_high_temp": "APP设置，默认开",
+   "alarm_low_battery": true,
+   "alarm_door_ajar": true,
+   "alarm_pry": true,
+   "alarm_force_lock": true,
+   "alarm_invalid_period": true,
+   "alarm_duress": true,
+   "free_8s_cloud": true,
+   "door_states": [
+    "locked",
+    "unlocked"
+   ],
+   "temp_password": true,
+   "combo_unlock_config": "app",
+   "feedback": true,
+   "app_volume": [
+    "talk",
+    "prompt"
+   ],
+   "face_auto_sense": true,
+   "electronic_deadlock": true,
+   "record_call": true,
+   "record_unlock": true,
+   "record_operation": true,
+   "record_alarm": true
+  },
+  "device_type": "oneway_wifi_lock",
+  "provisioning": "ble",
+  "online_model": "oneway_report"
+ },
+ {
+  "model": "V7i-pro",
+  "category": "smart_lock",
+  "features": {
+   "enroll_entry": [
+    "登记键"
+   ],
+   "enroll_modes": [
+    "管理员模式",
+    "普通用户模式"
+   ],
+   "reboot": [
+    "长按3s门铃键",
+    "重启键"
+   ],
+   "lock_body": "mechanical",
+   "key_capacity": {
+    "password": 10,
+    "card": 10,
+    "fingerprint": 100,
+    "face": 20,
+    "ble_key": 5,
+    "temp_password": 5
+   },
+   "ble_key_unlock": true,
+   "admin_pwd_unlock": true,
+   "face_height_range": "1.2m-2.0m",
+   "inside_unlock": [
+    "门内开门键",
+    "旋转把手"
+   ],
+   "inside_deadlock": [
+    "机械旋钮"
+   ],
+   "modes": [
+    "trial",
+    "do_not_disturb",
+    "passage"
+   ],
+   "one_time_mute": true,
+   "mute_mode": true,
+   "local_volume": true,
+   "power": "dual_li",
+   "screen_live": true,
+   "screen_playback": true,
+   "screen_weather": true,
+   "screen_memo": true,
+   "alarm_tamper": "本地设置，默认开",
+   "alarm_high_temp": "APP设置，默认开",
+   "alarm_low_battery": true,
+   "alarm_force_lock": true,
+   "alarm_invalid_period": true,
+   "alarm_duress": true,
+   "alarm_loitering": true,
+   "storage": [
+    "cloud",
+    "sd"
+   ],
+   "bundled_cloud_plan": "30天7天云存储",
+   "free_8s_cloud": true,
+   "camera_resolution": "高清：1296x2304; 标清：480×640",
+   "camera_fov": "127°",
+   "talk": true,
+   "live_stream": true,
+   "doorbell_call": true,
+   "voice_change": true,
+   "quick_reply": true,
+   "remote_unlock": true,
+   "loitering_config": true,
+   "loitering_screen": true,
+   "key_management": true,
+   "temp_password": true,
+   "power_mode_switch": true,
+   "combo_unlock_config": "app",
+   "night_vision": "app设置",
+   "wdr": true,
+   "feedback": true,
+   "app_volume": [
+    "talk",
+    "prompt"
+   ],
+   "screen_brightness": true,
+   "face_auto_sense": true,
+   "weather_config": true,
+   "memo_config": true,
+   "network_config": true,
+   "auto_lock": "15/30/45/60s",
+   "record_call": true,
+   "record_unlock": true,
+   "record_operation": true,
+   "record_alarm": true
+  },
+  "device_type": "video_lock",
+  "provisioning": "ble",
+  "online_model": "keepalive_sleep"
+ },
+ {
+  "model": "V7-pro",
+  "category": "smart_lock",
+  "features": {
+   "enroll_entry": [
+    "登记键"
+   ],
+   "enroll_modes": [
+    "管理员模式",
+    "普通用户模式"
+   ],
+   "reboot": [
+    "长按3s门铃键",
+    "重启键"
+   ],
+   "lock_body": "mechanical",
+   "key_capacity": {
+    "password": 10,
+    "card": 10,
+    "fingerprint": 100,
+    "ble_key": 5,
+    "temp_password": 5
+   },
+   "ble_key_unlock": true,
+   "admin_pwd_unlock": true,
+   "inside_unlock": [
+    "门内开门键",
+    "旋转把手"
+   ],
+   "inside_deadlock": [
+    "机械旋钮"
+   ],
+   "modes": [
+    "trial",
+    "do_not_disturb",
+    "passage"
+   ],
+   "one_time_mute": true,
+   "mute_mode": true,
+   "local_volume": true,
+   "power": "dual_li",
+   "screen_live": true,
+   "screen_playback": true,
+   "screen_weather": true,
+   "screen_memo": true,
+   "alarm_tamper": "本地设置，默认开",
+   "alarm_high_temp": "APP设置，默认开",
+   "alarm_low_battery": true,
+   "alarm_force_lock": true,
+   "alarm_invalid_period": true,
+   "alarm_duress": true,
+   "alarm_loitering": true,
+   "storage": [
+    "cloud",
+    "sd"
+   ],
+   "bundled_cloud_plan": "30天7天云存储",
+   "free_8s_cloud": true,
+   "camera_resolution": "高清：1296x2304; 标清：480×640",
+   "camera_fov": "127°",
+   "talk": true,
+   "live_stream": true,
+   "doorbell_call": true,
+   "voice_change": true,
+   "quick_reply": true,
+   "remote_unlock": true,
+   "loitering_config": true,
+   "loitering_screen": true,
+   "key_management": true,
+   "temp_password": true,
+   "power_mode_switch": true,
+   "combo_unlock_config": "app",
+   "night_vision": "app设置",
+   "wdr": true,
+   "feedback": true,
+   "app_volume": [
+    "talk",
+    "prompt"
+   ],
+   "screen_brightness": true,
+   "face_auto_sense": true,
+   "weather_config": true,
+   "memo_config": true,
+   "network_config": true,
+   "auto_lock": "15/30/45/60s",
+   "record_call": true,
+   "record_unlock": true,
+   "record_operation": true,
+   "record_alarm": true
+  },
+  "device_type": "video_lock",
+  "provisioning": "ble",
+  "online_model": "keepalive_sleep"
+ },
+ {
+  "model": "ROCK1-vip",
+  "category": "smart_lock",
+  "features": {
+   "enroll_entry": [
+    "登记键"
+   ],
+   "enroll_modes": [
+    "管理员模式",
+    "普通用户模式"
+   ],
+   "reboot": [
+    "长按3s门铃键",
+    "重启键"
+   ],
+   "lock_body": "auto",
+   "key_capacity": {
+    "password": 10,
+    "card": 10,
+    "fingerprint": 100,
+    "face": 20,
+    "temp_password": 5
+   },
+   "face_height_range": "1.2m-2.0m",
+   "inside_unlock": [
+    "旋钮开门",
+    "生物感应+触摸按键"
+   ],
+   "inside_deadlock": [
+    "长按3s门内反锁键",
+    "app上开启电子反锁"
+   ],
+   "modes": [
+    "trial",
+    "do_not_disturb",
+    "passage"
+   ],
+   "one_time_mute": true,
+   "local_volume": true,
+   "power": "dry+li",
+   "screen_live": true,
+   "screen_playback": true,
+   "screen_weather": true,
+   "screen_memo": true,
+   "alarm_tamper": "本地设置，默认开",
+   "alarm_high_temp": "APP设置，默认开",
+   "alarm_low_battery": true,
+   "alarm_door_ajar": true,
+   "alarm_pry": true,
+   "alarm_force_lock": true,
+   "alarm_invalid_period": true,
+   "alarm_duress": true,
+   "alarm_loitering": true,
+   "storage": [
+    "cloud",
+    "sd"
+   ],
+   "bundled_cloud_plan": "30天7天云存储",
+   "free_8s_cloud": true,
+   "door_states": [
+    "locked",
+    "unlocked"
+   ],
+   "camera_resolution": "高清：2048x1536; 标清：480×640",
+   "camera_fov": "150°",
+   "talk": true,
+   "live_stream": true,
+   "doorbell_call": true,
+   "voice_change": true,
+   "quick_reply": true,
+   "remote_unlock": true,
+   "loitering_config": true,
+   "loitering_screen": true,
+   "key_management": true,
+   "temp_password": true,
+   "power_mode_switch": true,
+   "combo_unlock_config": "app",
+   "night_vision": "app设置",
+   "wdr": true,
+   "feedback": true,
+   "app_volume": [
+    "talk",
+    "prompt"
+   ],
+   "screen_brightness": true,
+   "face_auto_sense": true,
+   "electronic_deadlock": true,
+   "weather_config": true,
+   "memo_config": true,
+   "network_config": true,
+   "record_call": true,
+   "record_unlock": true,
+   "record_operation": true,
+   "record_alarm": true
+  },
+  "device_type": "video_lock",
+  "provisioning": "wifi_ap",
+  "online_model": "keepalive_sleep"
+ },
+ {
+  "model": "ROCK1-vp",
+  "category": "smart_lock",
+  "features": {
+   "enroll_entry": [
+    "登记键"
+   ],
+   "enroll_modes": [
+    "管理员模式",
+    "普通用户模式"
+   ],
+   "reboot": [
+    "长按3s门铃键",
+    "重启键"
+   ],
+   "lock_body": "auto",
+   "key_capacity": {
+    "password": 10,
+    "card": 10,
+    "fingerprint": 100,
+    "temp_password": 5
+   },
+   "inside_unlock": [
+    "旋钮开门",
+    "生物感应+触摸按键"
+   ],
+   "inside_deadlock": [
+    "长按3s门内反锁键",
+    "app上开启电子反锁"
+   ],
+   "modes": [
+    "trial",
+    "do_not_disturb",
+    "passage"
+   ],
+   "one_time_mute": true,
+   "local_volume": true,
+   "power": "dry+li",
+   "screen_live": true,
+   "screen_playback": true,
+   "screen_weather": true,
+   "screen_memo": true,
+   "alarm_tamper": "本地设置，默认开",
+   "alarm_high_temp": "APP设置，默认开",
+   "alarm_low_battery": true,
+   "alarm_door_ajar": true,
+   "alarm_pry": true,
+   "alarm_force_lock": true,
+   "alarm_invalid_period": true,
+   "alarm_duress": true,
+   "alarm_loitering": true,
+   "storage": [
+    "cloud",
+    "sd"
+   ],
+   "bundled_cloud_plan": "30天7天云存储",
+   "free_8s_cloud": true,
+   "door_states": [
+    "locked",
+    "unlocked"
+   ],
+   "camera_resolution": "高清：2048x1536; 标清：480×640",
+   "camera_fov": "150°",
+   "talk": true,
+   "live_stream": true,
+   "doorbell_call": true,
+   "voice_change": true,
+   "quick_reply": true,
+   "remote_unlock": true,
+   "loitering_config": true,
+   "loitering_screen": true,
+   "key_management": true,
+   "temp_password": true,
+   "power_mode_switch": true,
+   "combo_unlock_config": "app",
+   "night_vision": "app设置",
+   "wdr": true,
+   "feedback": true,
+   "app_volume": [
+    "talk",
+    "prompt"
+   ],
+   "screen_brightness": true,
+   "electronic_deadlock": true,
+   "weather_config": true,
+   "memo_config": true,
+   "network_config": true,
+   "record_call": true,
+   "record_unlock": true,
+   "record_operation": true,
+   "record_alarm": true
+  },
+  "device_type": "video_lock",
+  "provisioning": "wifi_ap",
+  "online_model": "keepalive_sleep"
+ },
+ {
+  "model": "ROCK1",
+  "category": "smart_lock",
+  "features": {
+   "enroll_entry": [
+    "登记键"
+   ],
+   "enroll_modes": [
+    "管理员模式",
+    "普通用户模式"
+   ],
+   "reboot": [
+    "长按3s门铃键",
+    "重启键"
+   ],
+   "lock_body": "auto",
+   "key_capacity": {
+    "password": 10,
+    "card": 10,
+    "fingerprint": 100,
+    "temp_password": 5
+   },
+   "inside_unlock": [
+    "旋钮开门",
+    "生物感应+触摸按键"
+   ],
+   "inside_deadlock": [
+    "长按3s门内反锁键",
+    "app上开启电子反锁"
+   ],
+   "modes": [
+    "trial",
+    "do_not_disturb",
+    "passage"
+   ],
+   "one_time_mute": true,
+   "local_volume": true,
+   "power": "dry_battery",
+   "alarm_tamper": "本地设置，默认开",
+   "alarm_high_temp": "APP设置，默认开",
+   "alarm_low_battery": true,
+   "alarm_door_ajar": true,
+   "alarm_pry": true,
+   "alarm_force_lock": true,
+   "alarm_invalid_period": true,
+   "alarm_duress": true,
+   "storage": [
+    "cloud",
+    "sd"
+   ],
+   "door_states": [
+    "locked",
+    "unlocked"
+   ],
+   "key_management": true,
+   "temp_password": true,
+   "power_mode_switch": true,
+   "combo_unlock_config": "app",
+   "app_volume": [
+    "prompt"
+   ],
+   "electronic_deadlock": true,
+   "network_config": true,
+   "record_call": true,
+   "record_unlock": true,
+   "record_operation": true,
+   "record_alarm": true
+  },
+  "device_type": "oneway_wifi_lock",
+  "provisioning": "wifi_ap",
+  "online_model": "oneway_report"
+ },
+ {
+  "model": "V1",
+  "category": "smart_lock",
+  "features": {
+   "enroll_entry": [
+    "长按【0】"
+   ],
+   "enroll_modes": [
+    "管理员模式",
+    "普通用户模式"
+   ],
+   "reboot": [
+    "长按3s门铃键"
+   ],
+   "lock_body": "mechanical",
+   "key_capacity": {
+    "password": 10,
+    "card": 10,
+    "fingerprint": 100,
+    "temp_password": 5
+   },
+   "inside_unlock": [
+    "执手下压"
+   ],
+   "inside_deadlock": [
+    "机械旋钮"
+   ],
+   "modes": [
+    "trial",
+    "do_not_disturb",
+    "passage"
+   ],
+   "one_time_mute": true,
+   "local_volume": true,
+   "power": "dry+li",
+   "alarm_tamper": "本地设置，默认开",
+   "alarm_high_temp": "APP设置，默认开",
+   "alarm_low_battery": true,
+   "alarm_force_lock": true,
+   "alarm_invalid_period": true,
+   "alarm_duress": true,
+   "alarm_loitering": true,
+   "storage": [
+    "sd"
+   ],
+   "bundled_cloud_plan": "30天7天云存储",
+   "free_8s_cloud": true,
+   "camera_resolution": "高清：2048*1536; 标清：480x640",
+   "camera_fov": "160°",
+   "talk": true,
+   "live_stream": true,
+   "doorbell_call": true,
+   "voice_change": true,
+   "quick_reply": true,
+   "remote_unlock": true,
+   "loitering_config": true,
+   "key_management": true,
+   "temp_password": true,
+   "power_mode_switch": true,
+   "combo_unlock_config": "app",
+   "night_vision": "app设置",
+   "wdr": true,
+   "feedback": true,
+   "app_volume": [
+    "talk",
+    "prompt"
+   ],
+   "network_config": true,
+   "record_call": true,
+   "record_unlock": true,
+   "record_operation": true,
+   "record_alarm": true
+  },
+  "device_type": "video_lock",
+  "provisioning": "wifi_ap",
+  "online_model": "keepalive_sleep"
+ },
+ {
+  "model": "P130",
+  "category": "smart_lock",
+  "features": {
+   "enroll_entry": [
+    "登记键"
+   ],
+   "enroll_modes": [
+    "管理员模式",
+    "普通用户模式"
+   ],
+   "reboot": [
+    "重启键"
+   ],
+   "lock_body": "mechanical",
+   "key_capacity": {
+    "password": 10,
+    "card": 10,
+    "fingerprint": 50,
+    "temp_password": 5
+   },
+   "inside_unlock": [
+    "执手下压"
+   ],
+   "inside_deadlock": [
+    "长按2s反锁键"
+   ],
+   "one_time_mute": true,
+   "power": "dry_battery",
+   "alarm_tamper": "无设置项，默认开",
+   "alarm_low_battery": true,
+   "alarm_force_lock": true,
+   "alarm_invalid_period": true,
+   "alarm_duress": true,
+   "alarm_loitering": true,
+   "storage": [
+    "cloud"
+   ],
+   "bundled_cloud_plan": "30天7天云存储",
+   "camera_resolution": "高清：1920*1080; 标清：360x640",
+   "camera_fov": "120°",
+   "talk": true,
+   "live_stream": true,
+   "doorbell_call": true,
+   "voice_change": true,
+   "remote_unlock": true,
+   "loitering_config": true,
+   "key_management": true,
+   "temp_password": true,
+   "power_mode_switch": true,
+   "combo_unlock_config": "app",
+   "night_vision": "不能设置，默认开",
+   "noise_reduction": true,
+   "feedback": true,
+   "app_volume": [
+    "talk",
+    "prompt"
+   ],
+   "network_config": true,
+   "record_call": true,
+   "record_unlock": true,
+   "record_operation": true,
+   "record_alarm": true
+  },
+  "device_type": "video_lock",
+  "provisioning": "wifi_ap",
+  "online_model": "keepalive_sleep"
+ },
+ {
+  "model": "V7",
+  "category": "smart_lock",
+  "features": {
+   "enroll_entry": [
+    "登记键"
+   ],
+   "enroll_modes": [
+    "管理员模式",
+    "普通用户模式"
+   ],
+   "reboot": [
+    "重启键"
+   ],
+   "lock_body": "mechanical",
+   "key_capacity": {
+    "password": 10,
+    "card": 10,
+    "fingerprint": 100,
+    "temp_password": 5
+   },
+   "inside_unlock": [
+    "门内开门键",
+    "旋转把手"
+   ],
+   "inside_deadlock": [
+    "机械旋钮"
+   ],
+   "modes": [
+    "trial",
+    "do_not_disturb",
+    "passage",
+    "debug"
+   ],
+   "one_time_mute": true,
+   "power": "dual_li",
+   "alarm_tamper": "APP设置，默认关",
+   "alarm_high_temp": "APP设置，默认关",
+   "alarm_low_battery": true,
+   "alarm_force_lock": true,
+   "alarm_invalid_period": true,
+   "alarm_duress": true,
+   "alarm_loitering": true,
+   "storage": [
+    "cloud",
+    "sd"
+   ],
+   "bundled_cloud_plan": "永久1天云存储",
+   "free_8s_cloud": true,
+   "camera_resolution": "高清：1920*1080; 标清：360x640",
+   "camera_fov": "140°",
+   "talk": true,
+   "live_stream": true,
+   "doorbell_call": true,
+   "voice_change": true,
+   "quick_reply": true,
+   "remote_unlock": true,
+   "loitering_config": true,
+   "key_management": true,
+   "temp_password": true,
+   "power_mode_switch": true,
+   "combo_unlock_config": "app",
+   "night_vision": "app设置",
+   "wdr": true,
+   "noise_reduction": true,
+   "feedback": true,
+   "app_volume": [
+    "talk",
+    "prompt"
+   ],
+   "network_config": true,
+   "auto_lock": "15/30/45/60s",
+   "record_call": true,
+   "record_unlock": true,
+   "record_operation": true,
+   "record_alarm": true
+  },
+  "device_type": "video_lock",
+  "provisioning": "wifi_ap",
+  "online_model": "keepalive_sleep"
+ },
+ {
+  "model": "K7i",
+  "category": "smart_lock",
+  "features": {
+   "enroll_entry": [
+    "登记键"
+   ],
+   "enroll_modes": [
+    "管理员模式",
+    "普通用户模式"
+   ],
+   "reboot": [
+    "重启键"
+   ],
+   "lock_body": "mechanical",
+   "key_capacity": {
+    "password": 10,
+    "card": 50,
+    "fingerprint": 50,
+    "face": 20,
+    "ble_key": 1,
+    "temp_password": 5
+   },
+   "ble_key_unlock": true,
+   "face_height_range": "1.16m-1.95m",
+   "inside_unlock": [
+    "门内开门键",
+    "旋转把手"
+   ],
+   "inside_deadlock": [
+    "机械旋钮"
+   ],
+   "modes": [
+    "trial",
+    "do_not_disturb",
+    "passage",
+    "debug"
+   ],
+   "one_time_mute": true,
+   "mute_mode": true,
+   "power": "dual_li",
+   "alarm_tamper": "本地设置，默认开",
+   "alarm_low_battery": true,
+   "alarm_force_lock": true,
+   "alarm_invalid_period": true,
+   "key_management": true,
+   "temp_password": true,
+   "combo_unlock_config": "app",
+   "app_volume": [
+    "prompt"
+   ],
+   "face_auto_sense": true,
+   "auto_lock": "15/30/45/60s",
+   "record_call": true,
+   "record_unlock": true,
+   "record_operation": true,
+   "record_alarm": true
+  },
+  "device_type": "ble_lock",
+  "provisioning": "ble",
+  "online_model": "offline"
+ },
+ {
+  "model": "V8i",
+  "category": "smart_lock",
+  "features": {
+   "enroll_entry": [
+    "登记键"
+   ],
+   "enroll_modes": [
+    "管理员模式",
+    "普通用户模式"
+   ],
+   "reboot": [
+    "重启键"
+   ],
+   "lock_body": "auto",
+   "key_capacity": {
+    "password": 10,
+    "card": 10,
+    "fingerprint": 50,
+    "face": 20,
+    "temp_password": 5
+   },
+   "face_height_range": "1.16m-1.95m",
+   "inside_unlock": [
+    "推拉把手",
+    "双触摸按键"
+   ],
+   "modes": [
+    "trial",
+    "do_not_disturb",
+    "passage"
+   ],
+   "one_time_mute": true,
+   "power": "dry+li",
+   "alarm_tamper": "本地设置，默认开",
+   "alarm_low_battery": true,
+   "alarm_door_ajar": true,
+   "alarm_pry": true,
+   "alarm_force_lock": true,
+   "alarm_invalid_period": true,
+   "alarm_duress": true,
+   "alarm_loitering": true,
+   "storage": [
+    "cloud"
+   ],
+   "bundled_cloud_plan": "1年7天云存储",
+   "door_states": [
+    "locked",
+    "unlocked",
+    "not_closed"
+   ],
+   "camera_resolution": "高清：1920*1080; 标清：360x640",
+   "camera_fov": "130°",
+   "talk": true,
+   "live_stream": true,
+   "doorbell_call": true,
+   "voice_change": true,
+   "remote_unlock": true,
+   "loitering_config": true,
+   "key_management": true,
+   "temp_password": true,
+   "power_mode_switch": true,
+   "combo_unlock_config": "local",
+   "night_vision": "app设置",
+   "wdr": true,
+   "noise_reduction": true,
+   "feedback": true,
+   "app_volume": [
+    "talk",
+    "prompt"
+   ],
+   "network_config": true,
+   "record_call": true,
+   "record_unlock": true,
+   "record_operation": true,
+   "record_alarm": true
+  },
+  "device_type": "video_lock",
+  "provisioning": "wifi_ap",
+  "online_model": "keepalive_sleep"
+ },
+ {
+  "model": "V8",
+  "category": "smart_lock",
+  "features": {
+   "enroll_entry": [
+    "登记键"
+   ],
+   "enroll_modes": [
+    "管理员模式",
+    "普通用户模式"
+   ],
+   "reboot": [
+    "重启键"
+   ],
+   "lock_body": "auto",
+   "key_capacity": {
+    "password": 10,
+    "card": 10,
+    "fingerprint": 50,
+    "temp_password": 5
+   },
+   "inside_unlock": [
+    "推拉把手",
+    "双触摸按键"
+   ],
+   "modes": [
+    "trial",
+    "do_not_disturb",
+    "passage"
+   ],
+   "one_time_mute": true,
+   "power": "dry+li",
+   "alarm_tamper": "本地设置，默认开",
+   "alarm_low_battery": true,
+   "alarm_door_ajar": true,
+   "alarm_pry": true,
+   "alarm_force_lock": true,
+   "alarm_invalid_period": true,
+   "alarm_duress": true,
+   "alarm_loitering": true,
+   "storage": [
+    "cloud"
+   ],
+   "bundled_cloud_plan": "1年7天云存储",
+   "door_states": [
+    "locked",
+    "unlocked",
+    "not_closed"
+   ],
+   "camera_resolution": "高清：1920*1080; 标清：360x640",
+   "camera_fov": "130°",
+   "talk": true,
+   "live_stream": true,
+   "doorbell_call": true,
+   "voice_change": true,
+   "remote_unlock": true,
+   "loitering_config": true,
+   "key_management": true,
+   "temp_password": true,
+   "power_mode_switch": true,
+   "combo_unlock_config": "local",
+   "night_vision": "app设置",
+   "wdr": true,
+   "noise_reduction": true,
+   "feedback": true,
+   "app_volume": [
+    "talk",
+    "prompt"
+   ],
+   "network_config": true,
+   "record_call": true,
+   "record_unlock": true,
+   "record_operation": true,
+   "record_alarm": true
+  },
+  "device_type": "video_lock",
+  "provisioning": "wifi_ap",
+  "online_model": "keepalive_sleep"
+ },
+ {
+  "model": "国内K1-W",
+  "category": "smart_lock",
+  "features": {
+   "enroll_entry": [
+    "长按【0】"
+   ],
+   "enroll_modes": [
+    "管理员模式",
+    "普通用户模式"
+   ],
+   "reboot": [
+    "长按3s门铃键"
+   ],
+   "lock_body": "mechanical",
+   "key_capacity": {
+    "password": 10,
+    "card": 10,
+    "fingerprint": 100,
+    "ble_key": 1,
+    "temp_password": 5
+   },
+   "ble_key_unlock": true,
+   "inside_unlock": [
+    "执手下压"
+   ],
+   "inside_deadlock": [
+    "机械旋钮"
+   ],
+   "modes": [
+    "trial",
+    "do_not_disturb",
+    "passage"
+   ],
+   "one_time_mute": true,
+   "local_volume": true,
+   "power": "dry_battery",
+   "alarm_tamper": "本地设置，默认开",
+   "alarm_high_temp": "APP设置，默认关",
+   "alarm_low_battery": true,
+   "alarm_force_lock": true,
+   "alarm_invalid_period": true,
+   "alarm_duress": true,
+   "combo_unlock_config": "app",
+   "app_volume": [
+    "prompt"
+   ],
+   "network_config": true,
+   "record_call": true,
+   "record_unlock": true,
+   "record_operation": true,
+   "record_alarm": true
+  },
+  "device_type": "oneway_wifi_lock",
+  "provisioning": "wifi_ap",
+  "online_model": "oneway_report"
+ },
+ {
+  "model": "国内K1S-W",
+  "category": "smart_lock",
+  "features": {
+   "enroll_entry": [
+    "长按【0】"
+   ],
+   "enroll_modes": [
+    "管理员模式",
+    "普通用户模式"
+   ],
+   "reboot": [
+    "长按3s门铃键"
+   ],
+   "lock_body": "mechanical",
+   "key_capacity": {
+    "password": 10,
+    "card": 10,
+    "fingerprint": 100,
+    "ble_key": 1,
+    "temp_password": 5
+   },
+   "ble_key_unlock": true,
+   "inside_unlock": [
+    "执手下压"
+   ],
+   "inside_deadlock": [
+    "机械旋钮"
+   ],
+   "modes": [
+    "trial",
+    "do_not_disturb",
+    "passage"
+   ],
+   "one_time_mute": true,
+   "local_volume": true,
+   "power": "dry_battery",
+   "alarm_tamper": "本地设置，默认开",
+   "alarm_high_temp": "APP设置，默认关",
+   "alarm_low_battery": true,
+   "alarm_force_lock": true,
+   "alarm_invalid_period": true,
+   "alarm_duress": true,
+   "combo_unlock_config": "app",
+   "app_volume": [
+    "prompt"
+   ],
+   "network_config": true,
+   "record_call": true,
+   "record_unlock": true,
+   "record_operation": true,
+   "record_alarm": true
+  },
+  "device_type": "oneway_wifi_lock",
+  "provisioning": "wifi_ap",
+  "online_model": "oneway_report"
+ },
+ {
+  "model": "海外K1S-W-imou",
+  "category": "smart_lock",
+  "features": {
+   "enroll_entry": [
+    "长按【0】"
+   ],
+   "reboot": [
+    "长按3s门铃键"
+   ],
+   "lock_body": "mechanical",
+   "key_capacity": {
+    "password": 10,
+    "card": 10,
+    "fingerprint": 100,
+    "ble_key": 1,
+    "temp_password": 5
+   },
+   "ble_key_unlock": true,
+   "admin_pwd_unlock": true,
+   "inside_unlock": [
+    "执手下压"
+   ],
+   "inside_deadlock": [
+    "机械旋钮"
+   ],
+   "modes": [
+    "trial",
+    "do_not_disturb",
+    "passage"
+   ],
+   "one_time_mute": true,
+   "local_volume": true,
+   "power": "dry_battery",
+   "alarm_tamper": "本地设置，默认开",
+   "alarm_high_temp": "APP设置，默认关",
+   "alarm_low_battery": true,
+   "alarm_force_lock": true,
+   "alarm_invalid_period": true,
+   "alarm_duress": true,
+   "combo_unlock_config": "app",
+   "app_volume": [
+    "prompt"
+   ],
+   "network_config": true,
+   "record_call": true,
+   "record_unlock": true,
+   "record_operation": true,
+   "record_alarm": true
+  },
+  "device_type": "oneway_wifi_lock",
+  "provisioning": "wifi_ap",
+  "online_model": "oneway_report"
+ },
+ {
+  "model": "K1-H(OA)-W办公室联网锁",
+  "category": "smart_lock",
+  "features": {
+   "enroll_entry": [
+    "长按【0】"
+   ],
+   "enroll_modes": [
+    "管理员模式",
+    "普通用户模式"
+   ],
+   "reboot": [
+    "长按3s门铃键"
+   ],
+   "lock_body": "mechanical",
+   "key_capacity": {
+    "password": 10,
+    "card": 10,
+    "fingerprint": 100,
+    "ble_key": 1,
+    "temp_password": 5
+   },
+   "ble_key_unlock": true,
+   "inside_unlock": [
+    "执手下压"
+   ],
+   "inside_deadlock": [
+    "机械旋钮"
+   ],
+   "modes": [
+    "trial",
+    "do_not_disturb"
+   ],
+   "one_time_mute": true,
+   "local_volume": true,
+   "power": "dry_battery",
+   "alarm_tamper": "本地设置，默认开",
+   "alarm_high_temp": "APP设置，默认关",
+   "alarm_low_battery": true,
+   "alarm_force_lock": true,
+   "alarm_invalid_period": true,
+   "alarm_duress": true,
+   "combo_unlock_config": "app",
+   "app_volume": [
+    "prompt"
+   ],
+   "network_config": true,
+   "record_call": true,
+   "record_unlock": true,
+   "record_operation": true,
+   "record_alarm": true
+  },
+  "device_type": "oneway_wifi_lock",
+  "provisioning": "wifi_ap",
+  "online_model": "oneway_report"
+ },
+ {
+  "model": "K1",
+  "category": "smart_lock",
+  "features": {
+   "enroll_entry": [
+    "长按【0】"
+   ],
+   "enroll_modes": [
+    "管理员模式",
+    "普通用户模式"
+   ],
+   "reboot": [
+    "长按3s门铃键"
+   ],
+   "lock_body": "mechanical",
+   "key_capacity": {
+    "password": 10,
+    "card": 10,
+    "fingerprint": 100,
+    "temp_password": 5
+   },
+   "inside_unlock": [
+    "执手下压"
+   ],
+   "inside_deadlock": [
+    "机械旋钮"
+   ],
+   "modes": [
+    "trial",
+    "do_not_disturb",
+    "passage"
+   ],
+   "one_time_mute": true,
+   "local_volume": true,
+   "power": "dry_battery",
+   "alarm_tamper": "本地设置，默认开",
+   "alarm_high_temp": "APP设置，默认开",
+   "alarm_low_battery": true,
+   "alarm_force_lock": true,
+   "alarm_invalid_period": true,
+   "alarm_duress": true,
+   "combo_unlock_config": "local"
+  },
+  "device_type": "standalone_lock",
+  "provisioning": "none",
+  "online_model": "offline"
+ }
+]

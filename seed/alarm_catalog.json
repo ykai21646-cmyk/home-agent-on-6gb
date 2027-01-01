@@ -1,0 +1,182 @@
+[
+ {
+  "code": "tamper",
+  "name": "防拆报警",
+  "push_text": "设备被破坏，请检查",
+  "record_seconds": 15,
+  "default": "开",
+  "configurable": "门锁本地管理员菜单",
+  "applies_to": "全部锁型（P130 不可关）",
+  "notes": "面板被拆时触发，锁端蜂鸣 30s"
+ },
+ {
+  "code": "pry",
+  "name": "防撬报警",
+  "push_text": "设备被破坏，请检查",
+  "record_seconds": 15,
+  "default": "开（跟随防拆开关）",
+  "configurable": "无单独开关",
+  "applies_to": "带锁舌检测的自动锁体（LIGHT/ROCK/V8 系）",
+  "notes": "主锁舌伸出状态下碰舌弹出即触发；新基线已取消"
+ },
+ {
+  "code": "door_not_closed",
+  "name": "门未关好",
+  "push_text": "门未关好，请检查",
+  "record_seconds": 0,
+  "default": "开，提醒时间 1min",
+  "configurable": "App：30s/1min/3min",
+  "applies_to": "带信号锁体的 2025 基线（LIGHT/R10/X10/L10）",
+  "notes": "开门后超过提醒时间未关门；每次开门只报一次；无录像"
+ },
+ {
+  "code": "door_ajar",
+  "name": "虚掩报警（假锁）",
+  "push_text": "门未关好",
+  "record_seconds": 0,
+  "default": "开",
+  "configurable": "无",
+  "applies_to": "带锁舌检测的锁体",
+  "notes": "方舌尝试伸出 3 次失败，锁端语音提示 3 次"
+ },
+ {
+  "code": "high_temp",
+  "name": "高温报警",
+  "push_text": "发生高温报警，请检查",
+  "record_seconds": 120,
+  "default": "多数机型开",
+  "configurable": "App",
+  "applies_to": "见能力表 alarm_high_temp",
+  "notes": "温度 > 80℃，锁端蜂鸣 30s"
+ },
+ {
+  "code": "low_battery_lock",
+  "name": "门锁电池低电",
+  "push_text": "门锁电池电量低，请及时更换电池",
+  "record_seconds": 0,
+  "default": "开",
+  "configurable": "不可关",
+  "applies_to": "全部",
+  "notes": "20% 仅中间页提示；10% 推送一次；1% 每次开门语音"
+ },
+ {
+  "code": "low_battery_camera",
+  "name": "摄像机电池低电",
+  "push_text": "视频电池电量低，请及时充电",
+  "record_seconds": 0,
+  "default": "开",
+  "configurable": "不可关",
+  "applies_to": "视频锁",
+  "notes": "30% 中间页；20/10/5/1% 各推送一次；<1% 时组合开门降级为单一方式"
+ },
+ {
+  "code": "force_lock",
+  "name": "恶意开门（强制锁定）",
+  "push_text": "有人企图恶意开门",
+  "record_seconds": 15,
+  "default": "开",
+  "configurable": "App",
+  "applies_to": "全部",
+  "notes": "任意密钥（蓝牙钥匙除外）连续错 5 次 → 锁定 90s（老机型：指纹5/密码3/卡3/人脸8，锁 3min）"
+ },
+ {
+  "code": "invalid_period",
+  "name": "尝试开门（非有效期）",
+  "push_text": "{user}尝试开门",
+  "record_seconds": 15,
+  "default": "开",
+  "configurable": "随密钥有效期",
+  "applies_to": "全部",
+  "notes": "周期用户在有效期外开门"
+ },
+ {
+  "code": "duress",
+  "name": "胁迫报警",
+  "push_text": "紧急！{user}受到胁迫",
+  "record_seconds": 15,
+  "default": "开",
+  "configurable": "App 设置胁迫密钥",
+  "applies_to": "除 K7i 外",
+  "notes": "人脸/掌静脉/蓝牙钥匙不能设为胁迫密钥；门内指纹胁迫不报"
+ },
+ {
+  "code": "loitering",
+  "name": "徘徊报警",
+  "push_text": "有人徘徊，请检查",
+  "record_seconds": "20/120/无限制",
+  "default": "开",
+  "configurable": "App：逗留 立即/5/15/30/60s，距离 远/中/近，间隔 立即/5/15/30/60s，录像上限",
+  "applies_to": "视频锁",
+  "notes": "通道模式下关闭；连续 5s 无人形则事件结束"
+ },
+ {
+  "code": "child_exit",
+  "name": "儿童出门",
+  "push_text": "有儿童出门",
+  "record_seconds": 15,
+  "default": "关",
+  "configurable": "App：区域、时间段",
+  "applies_to": "LIGHT 系等带门内检测机型",
+  "notes": "门内开门且检测到 1.4m 以下儿童"
+ },
+ {
+  "code": "package",
+  "name": "包裹检测（主摄）",
+  "push_text": "包裹来了",
+  "record_seconds": 15,
+  "default": "关",
+  "configurable": "App：时间段",
+  "applies_to": "部分视频锁",
+  "notes": "每次触发前需画面清零"
+ },
+ {
+  "code": "package_guard",
+  "name": "包裹卫士（辅摄）",
+  "push_text": "包裹已送达 / 包裹已取走 / 包裹数量变化",
+  "record_seconds": 15,
+  "default": "开，24h",
+  "configurable": "App",
+  "applies_to": "双摄机型（LIGHT1-sxp 等）",
+  "notes": "10min 定时抓图或雷达触发不唤醒 DSP 时抓图"
+ },
+ {
+  "code": "visitor",
+  "name": "访客检测",
+  "push_text": "陌生人出现在门口 / 访客出现在门口 / {name}出现在门口",
+  "record_seconds": 15,
+  "default": "开",
+  "configurable": "App：备注名、时间段",
+  "applies_to": "人脸视频锁",
+  "notes": "一个唤醒周期只报 1 条；访客库最多 20 张（新基线每用户 10 个特征）"
+ },
+ {
+  "code": "special_user",
+  "name": "特殊用户提醒",
+  "push_text": "{user}和陌生人同时进门",
+  "record_seconds": 15,
+  "default": "关",
+  "configurable": "App",
+  "applies_to": "新基线人脸视频锁",
+  "notes": "家人与陌生人同时出现"
+ },
+ {
+  "code": "doorbell",
+  "name": "门铃呼叫",
+  "push_text": "有人按门铃",
+  "record_seconds": "按通话时长",
+  "default": "开",
+  "configurable": "App 呼叫通知",
+  "applies_to": "视频锁",
+  "notes": "免扰模式下按门铃无效；接听最长 2min、未接 30s"
+ },
+ {
+  "code": "unlock",
+  "name": "开门记录",
+  "push_text": "{user}使用{method}开门",
+  "record_seconds": "-",
+  "default": "开（推送可关）",
+  "configurable": "App：推送开门消息开关",
+  "applies_to": "全部联网锁",
+  "notes": "通道模式下无开门记录"
+ }
+]

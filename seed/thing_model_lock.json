@@ -1,0 +1,178 @@
+{
+ "_说明": "物模型 ref 对照：Agent 工具 → SaaS 开放接口 → PaaS(DMS) → MQTT → 设备。属性用 properties，服务用 service+inputData，事件由设备上报。",
+ "properties": {
+  "106200": {
+   "name": "电池电量",
+   "type": "array<[status,battery_type,percent]>",
+   "rw": "r",
+   "notes": "status 0使用中 1充电中；battery_type 0摄像机电池 1门锁电池"
+  },
+  "106300": {
+   "name": "门状态",
+   "type": "enum{0 已锁,1 未锁,2 未关好}",
+   "rw": "r"
+  },
+  "106400": {
+   "name": "用电模式",
+   "type": "enum{0 自动,1 性能,2 省电,3 超级省电}",
+   "rw": "rw",
+   "risk": "write"
+  },
+  "1001": {
+   "name": "徘徊报警开关",
+   "type": "bool",
+   "rw": "rw",
+   "risk": "write"
+  },
+  "1002": {
+   "name": "逗留时长",
+   "type": "enum{0,5,15,30,60}s",
+   "rw": "rw",
+   "risk": "write"
+  },
+  "1003": {
+   "name": "检测距离",
+   "type": "enum{far,mid,near}",
+   "rw": "rw",
+   "risk": "write"
+  },
+  "1004": {
+   "name": "报警间隔",
+   "type": "enum{0,5,15,30,60}s",
+   "rw": "rw",
+   "risk": "write"
+  },
+  "1005": {
+   "name": "单次录像上限",
+   "type": "enum{20,120,-1}s",
+   "rw": "rw",
+   "risk": "write"
+  },
+  "107100": {
+   "name": "防拆报警开关",
+   "type": "bool",
+   "rw": "r",
+   "notes": "多数机型仅本地可改"
+  },
+  "107200": {
+   "name": "组合开门开关",
+   "type": "bool",
+   "rw": "rw",
+   "risk": "high"
+  },
+  "107300": {
+   "name": "电子反锁开关",
+   "type": "bool",
+   "rw": "rw",
+   "risk": "high"
+  },
+  "107400": {
+   "name": "推送开门消息开关",
+   "type": "bool",
+   "rw": "rw",
+   "risk": "write"
+  },
+  "107500": {
+   "name": "门未关好提醒",
+   "type": "{enable:bool,delay:enum{30,60,180}}",
+   "rw": "rw",
+   "risk": "write"
+  },
+  "108100": {
+   "name": "提示音音量",
+   "type": "enum{0,1,2,3}",
+   "rw": "rw",
+   "risk": "write"
+  },
+  "108200": {
+   "name": "对讲音量",
+   "type": "int 0-100",
+   "rw": "rw",
+   "risk": "write"
+  },
+  "108300": {
+   "name": "变声对讲",
+   "type": "enum{原声,大叔,电子音}",
+   "rw": "rw",
+   "risk": "write"
+  },
+  "109100": {
+   "name": "夜视模式",
+   "type": "enum{auto,on,off}",
+   "rw": "rw",
+   "risk": "write"
+  },
+  "109200": {
+   "name": "宽动态",
+   "type": "bool",
+   "rw": "rw",
+   "risk": "write"
+  },
+  "109300": {
+   "name": "屏幕亮度",
+   "type": "int 1-5",
+   "rw": "rw",
+   "risk": "write"
+  }
+ },
+ "services": {
+  "2100": {
+   "name": "查询密钥列表",
+   "in": {
+    "2101": "user_id(可选)"
+   },
+   "out": {
+    "2102": "keys[]"
+   },
+   "risk": "read"
+  },
+  "2200": {
+   "name": "修改密钥（名称/有效期/胁迫）",
+   "risk": "high",
+   "notes": "单向锁走离线配置，存在丢失风险"
+  },
+  "2300": {
+   "name": "删除密钥",
+   "risk": "high"
+  },
+  "2400": {
+   "name": "生成临时密码",
+   "risk": "forbidden_for_agent",
+   "notes": "最多 5 个未使用，一天 10 个；只给原生页面入口"
+  },
+  "2500": {
+   "name": "远程开门",
+   "risk": "forbidden_for_agent"
+  },
+  "2600": {
+   "name": "查询开门/操作记录摘要",
+   "risk": "read"
+  },
+  "96500": {
+   "name": "拉流请求（实时/对讲）",
+   "in": {
+    "96503": "方案 first/second",
+    "96504": "加密类型",
+    "96505": "码流 146主高/41辅高/156主标/157辅标"
+   },
+   "risk": "read",
+   "notes": "Agent 不直接拉流，只给 deeplink"
+  },
+  "97100": {
+   "name": "下发天气",
+   "risk": "system"
+  },
+  "97200": {
+   "name": "下发备忘（文字+语音 url）",
+   "risk": "write"
+  }
+ },
+ "events": {
+  "3001": "开门事件 {user_id, method, result, time}",
+  "3002": "报警事件 {alarm_code, record_id, snapshot, time}（code 见 alarm_catalog.json）",
+  "3003": "门状态变更 {state, time}",
+  "3004": "用电模式切换",
+  "3005": "上下线 / 唤醒状态 / 休眠状态",
+  "3006": "离线配置拉取完成 {applied_ops[]}"
+ }
+}

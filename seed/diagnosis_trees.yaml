@@ -1,0 +1,304 @@
+# 小乐故障诊断树（智能锁 + IPC）
+# 结构：每棵树由 trigger（意图/关键词）和有序 steps 组成。
+# 每个 step：check = 调用的只读工具或表达式；when = 命中条件；cause = 给用户的原因；
+#           fix = 可选修复动作（risk: read/write/high/forbidden）；stop = 命中后是否停止。
+# 约定：所有 check 都是只读；fix 中 write/high 必须先出确认卡片；forbidden 只给原生页面 deeplink。
+
+version: 1
+trees:
+
+  - id: lock_no_alarm
+    title: 门锁收不到报警 / 不报警
+    trigger: ["不报警", "收不到报警", "没有推送", "徘徊不提醒", "没收到消息"]
+    applies_to: [video_lock, oneway_wifi_lock]
+    steps:
+      - check: device.online_state
+        when: "offline"
+        cause: "门锁当前离线，报警无法上报。"
+        fix: {goto: lock_offline}
+        stop: true
+      - check: lock.mode
+        when: "passage"
+        cause: "门锁处于通道模式，通道模式下徘徊报警会被关闭，开门也不产生记录。"
+        fix: {action: open_native_page, page: "lock_mode", risk: forbidden, note: "需管理员在门锁本地退出通道模式"}
+        stop: true
+      - check: lock.power_mode
+        when: "super_power_saving"
+        cause: "门锁处于超级省电状态，休眠后不能被雷达/PIR 唤醒，所以不会产生徘徊报警。通常是摄像机电池电量低于 10% 自动进入。"
+        fix: {action: suggest, text: "给摄像机电池充电；充电到 30% 以上自动退出省电状态"}
+        stop: true
+      - check: alarm.setting(code)
+        when: "enable == false"
+        cause: "该报警开关已关闭。"
+        fix: {action: set_property, ref: "1001", value: true, risk: write}
+        stop: true
+      - check: alarm.setting(loitering)
+        when: "stay_time >= 30 or distance == near"
+        cause: "逗留时长设得较长或检测距离为“近”，快速经过的人不会触发。"
+        fix: {action: set_property, ref: "1002", value: 5, risk: write, note: "同时建议距离改为“中”"}
+        stop: false
+      - check: app.push_permission
+        when: "denied or dnd_on"
+        cause: "手机系统通知权限未开或 App 开了消息免打扰，报警已产生但没弹出。可以在消息列表里看到。"
+        fix: {action: open_native_page, page: "notification_settings", risk: read}
+        stop: true
+      - check: events.count(last=24h)
+        when: "> 0"
+        cause: "设备有在上报报警（过去 24 小时 {n} 条），可能是推送通道问题。"
+        fix: {action: create_service_ticket, risk: write}
+        stop: true
+      - default:
+        cause: "各项设置都正常，近期也没有触发记录，可能是门前没人逗留达到设置时长。可以站在门前 10 秒测试一下。"
+
+  - id: lock_offline
+    title: 门锁离线 / 连不上网
+    trigger: ["离线", "连不上", "显示不在线", "配网失败"]
+    steps:
+      - check: device.device_type
+        when: "oneway_wifi_lock"
+        cause: "单向 WiFi 锁平时不在线是正常的，它只在开门、报警时联网上报，App 无法远程唤醒。"
+        stop: true
+      - check: battery(lock)
+        when: "percent <= 5"
+        cause: "门锁电池电量过低（{percent}%），WiFi 模块可能无法工作。"
+        fix: {action: suggest, text: "更换门锁电池；应急时可用充电宝接门外 USB 口供电"}
+        stop: true
+      - check: battery(camera)
+        when: "percent < 10"
+        cause: "摄像机电池过低，设备进入超级省电状态，休眠后不保活，所以显示离线。"
+        fix: {action: suggest, text: "给摄像机电池充电"}
+        stop: true
+      - check: device.last_offline_reason
+        when: "ssid_not_found"
+        cause: "设备找不到原来的 WiFi 热点：可能改过 WiFi 名称/密码，或路由器只开了 5G。门锁只支持 2.4G。"
+        fix: {action: open_native_page, page: "network_config", risk: write}
+        stop: true
+      - check: device.last_offline_reason
+        when: "router_disconnected"
+        cause: "设备与路由器断开后会按 2/4/10/30 分钟、1/2/4/24 小时的间隔重连，可能还在等待下次重连。"
+        fix: {action: suggest, text: "按一下门铃或在门外唤醒门锁，会立即尝试重连"}
+        stop: true
+      - default:
+        cause: "可能是门口 WiFi 信号弱。建议用手机在门外测一下信号，必要时加装信号放大器。"
+        fix: {action: create_service_ticket, risk: write}
+
+  - id: live_view_failed
+    title: 看不了实时画面 / 拉流失败
+    trigger: ["看不了", "画面打不开", "一直加载", "预览失败", "唤醒不了"]
+    steps:
+      - check: lock.power_mode
+        when: "power_saving or super_power_saving"
+        cause: "设备在省电/超级省电状态，休眠后不保活，App 无法远程唤醒。"
+        fix: {action: suggest, text: "按一下门锁的门铃键唤醒后再查看；或在用电模式里改为性能模式（会更耗电）"}
+        stop: true
+      - check: device.online_state
+        when: "offline"
+        fix: {goto: lock_offline}
+        stop: true
+      - check: stream.last_error
+        when: "timeout_first_try"
+        cause: "设备从休眠到出流需要几秒，第一次拉流偶尔超时，第二次一般能成功。"
+        fix: {action: suggest, text: "退出后重新进入预览"}
+        stop: true
+      - check: stream.concurrent_clients
+        when: "> 1"
+        cause: "有其他手机正在看同一台设备，设备同一时间只输出一种清晰度，可能出现画面和清晰度标识不一致。"
+        stop: true
+      - default:
+        cause: "网络较差可能导致拉流失败。"
+        fix: {action: create_service_ticket, risk: write}
+
+  - id: deleted_key_still_works
+    title: 删除的密码/指纹还能开门
+    trigger: ["删了还能开", "删除不生效", "密码删不掉"]
+    steps:
+      - check: pending_ops(device)
+        when: "has pending delete"
+        cause: "删除指令已下发到云端，但门锁还没拉取（门锁休眠或单向锁未联网）。门锁下次联网时会执行。"
+        fix: {action: suggest, text: "在门锁上按一下门铃或开一次门让它联网，然后刷新密钥列表确认"}
+        stop: true
+      - check: device.device_type
+        when: "oneway_wifi_lock"
+        cause: "单向锁先拉取云端配置再上报本地配置，两者之间几秒内的修改可能被覆盖。"
+        fix: {action: suggest, text: "建议用蓝牙连接门锁后再删除（App 内“蓝牙管理”）"}
+        stop: true
+      - check: keys.count(device)
+        when: "> 120"
+        cause: "密钥总数超过 120 个，WiFi 模块无法处理 App 侧的修改。"
+        fix: {action: suggest, text: "在门锁本地管理员模式下删除，或先清理不用的密钥"}
+        stop: true
+      - default:
+        fix: {action: create_service_ticket, risk: write}
+
+  - id: face_unlock_failed
+    title: 人脸开不了门
+    trigger: ["人脸识别不了", "刷脸开不了", "人脸失败"]
+    steps:
+      - check: lock.mode
+        when: "passage or do_not_disturb"
+        cause: "通道/免扰模式下不支持人脸开门。"
+        stop: true
+      - check: lock.face_locked
+        when: "true"
+        cause: "连续 8 次识别为无效人脸，人脸功能已锁定 3 分钟（重启不会解除）。可用门内开门、蓝牙钥匙、临时密码等方式解除。"
+        stop: true
+      - check: lock.force_locked
+        when: "true"
+        cause: "门锁处于强制锁定（连续输错 5 次），90 秒内不支持本地开门。"
+        stop: true
+      - check: battery(camera)
+        when: "percent < 1"
+        cause: "人脸模组由摄像机电池供电，电量过低时人脸不可用，组合开门会自动降级为单一方式。"
+        stop: true
+      - check: setting.face_auto_sense
+        when: "false"
+        cause: "人脸自动感应已关闭，需要手动按人脸识别键。"
+        fix: {action: set_property, ref: "face_auto_sense", value: true, risk: write}
+        stop: true
+      - check: setting.anti_misopen_seconds
+        when: "> 0 and recent_unlock_within(anti_misopen_seconds)"
+        cause: "刚开过门，处于人脸防误开时间内，不会自动唤醒人脸（防止回头误开）。可以手动按人脸键。"
+        stop: true
+      - default:
+        cause: "识别身高范围约 1.2m–2.0m；请正对镜头、摘掉帽子口罩，必要时重新录入人脸。"
+
+  - id: door_state_wrong
+    title: App 门状态不对（明明锁了显示未锁）
+    trigger: ["显示未锁", "门状态不对", "门锁状态错误"]
+    steps:
+      - check: device.online_state
+        when: "sleep"
+        cause: "门锁休眠时状态由 WiFi 模块上报，偶发时间戳顺序问题导致后一次状态被平台丢弃。"
+        fix: {action: suggest, text: "唤醒门锁（按门铃或打开实时画面）后状态会刷新"}
+        stop: true
+      - default:
+        fix: {action: create_service_ticket, risk: write}
+
+  - id: battery_inaccurate
+    title: 电量显示不准 / 掉电快
+    trigger: ["电量不准", "掉电快", "耗电快", "电池"]
+    steps:
+      - check: device.offline_hours(last=7d)
+        when: "> 24"
+        cause: "设备离线期间会定时唤醒重连，重连瞬间电压下降会让电量读数偏低，联网稳定后会恢复。"
+        stop: true
+      - check: lock.power_mode
+        when: "performance"
+        cause: "性能模式下休眠仍保活，WiFi 功耗是主要来源，掉电比自动模式快。"
+        fix: {action: set_property, ref: "106400", value: 0, risk: write}
+        stop: true
+      - check: alarm.setting(loitering)
+        when: "stay_time == 0 and interval == 0"
+        cause: "徘徊报警设成“立即 + 无间隔”，门口人多时会频繁唤醒录像，非常耗电。"
+        fix: {action: set_property, ref: "1004", value: 15, risk: write}
+        stop: true
+      - default:
+        cause: "门锁电池正常可用 6–12 个月，摄像机电池视使用频率 2–6 个月充一次。"
+
+  - id: weather_city_wrong
+    title: 天气预报城市不对
+    trigger: ["天气不对", "天气城市"]
+    steps:
+      - check: device.reset_without_unbind
+        when: "true"
+        cause: "门锁恢复出厂后没有在 App 删除就直接重新配网，平台不会刷新天气城市。"
+        fix: {action: suggest, text: "在 App 删除设备后重新扫码添加；或修改家庭位置后等待次日更新"}
+        stop: true
+      - default:
+        cause: "天气按家庭位置下发，每天凌晨更新一次。"
+        fix: {action: open_native_page, page: "home_location", risk: write}
+
+  - id: upgrade_failed
+    title: 固件升级失败
+    trigger: ["升级失败", "无法升级", "电量过低无法升级"]
+    steps:
+      - check: battery(lock), battery(camera)
+        when: "lock < 20 or camera < 50"
+        cause: "升级要求门锁电池 > 20% 且摄像机电池 > 50%。"
+        stop: true
+      - check: device.online_state
+        when: "offline"
+        fix: {goto: lock_offline}
+        stop: true
+      - default:
+        cause: "下载过程中断网会终止升级，需重新进入升级页面。升级中请勿拆电池。"
+
+  - id: no_recording
+    title: 看不到录像 / 录像只有几秒
+    trigger: ["没有录像", "录像只有8秒", "看不了回放", "云录像"]
+    steps:
+      - check: entitlement.cloud_storage
+        when: "none and features.free_8s_cloud"
+        cause: "未开通云存储时，仅提供免费 8 秒云录像，且只保留最近 24 小时。"
+        fix: {action: open_native_page, page: "cloud_storage", risk: read}
+        stop: true
+      - check: lock.power_mode
+        when: "power_saving or super_power_saving"
+        cause: "省电/超级省电状态下无法查看 SD 卡本地录像。"
+        stop: true
+      - check: features.storage
+        when: "'sd' not in storage"
+        cause: "该型号不支持本地存储，只能看云录像。"
+        stop: true
+      - default:
+        cause: "请确认 SD 卡已插入并在设备设置里显示正常。"
+
+  # ---------------- IPC ----------------
+  - id: ipc_no_alarm
+    title: 摄像机不报警
+    trigger: ["摄像头不报警", "没有动检消息", "不提醒有人"]
+    applies_to: [ipc]
+    steps:
+      - check: device.online_state
+        when: "offline"
+        fix: {goto: ipc_offline}
+        stop: true
+      - check: ipc.privacy_mode
+        when: "true"
+        cause: "隐私模式开启中，摄像机不录像、不检测。"
+        fix: {action: set_property, ref: "privacy_mode", value: false, risk: write}
+        stop: true
+      - check: ipc.motion_detect.enable
+        when: "false"
+        cause: "动检总开关已关闭。"
+        fix: {action: set_property, ref: "motion_detect.enable", value: true, risk: write}
+        stop: true
+      - check: ipc.alarm_schedule
+        when: "now not in schedule"
+        cause: "当前不在布防时间段内（{schedule}）。"
+        fix: {action: open_native_page, page: "alarm_schedule", risk: write}
+        stop: true
+      - check: entitlement.ai_reminder
+        when: "enabled and ipc.motion_detect.enable == false"
+        cause: "开通了云端 AI 提醒但设备动检关闭，云端 AI 依赖动检，会收不到任何消息。"
+        fix: {action: set_property, ref: "motion_detect.enable", value: true, risk: write}
+        stop: true
+      - check: ipc.motion_detect.sensitivity
+        when: "<= 2"
+        cause: "动检灵敏度较低。"
+        fix: {action: set_property, ref: "motion_detect.sensitivity", value: 4, risk: write}
+        stop: false
+      - check: app.push_permission
+        when: "denied or dnd_on"
+        cause: "手机通知权限或免打扰导致没弹出。"
+        stop: true
+      - default:
+        fix: {action: create_service_ticket, risk: write}
+
+  - id: ipc_offline
+    title: 摄像机离线
+    trigger: ["摄像头离线", "摄像机不在线"]
+    applies_to: [ipc]
+    steps:
+      - check: device.offline_since
+        when: "< 10min"
+        cause: "设备刚掉线，可能在重启或网络切换中，稍等几分钟。"
+        stop: true
+      - check: device.last_offline_reason
+        when: "ssid_not_found or auth_failed"
+        cause: "WiFi 名称或密码变更，设备连不上。"
+        fix: {action: open_native_page, page: "network_config", risk: write}
+        stop: true
+      - default:
+        cause: "请检查摄像机电源灯和路由器是否正常，断电重启一次。"
+        fix: {action: create_service_ticket, risk: write}

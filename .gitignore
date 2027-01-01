@@ -1,0 +1,18 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+data/
+
+node_modules/
+dist/
+
+# your own runs; published results live in docs/results/
+docs/eval_*
+docs/bench_*
+docs/probe_*
+docs/retrieval_*

@@ -1,0 +1,82 @@
+{
+ "properties": {
+  "privacy_mode": {
+   "name": "隐私模式",
+   "type": "bool",
+   "risk": "write"
+  },
+  "motion_detect.enable": {
+   "name": "动检开关",
+   "type": "bool",
+   "risk": "write"
+  },
+  "motion_detect.sensitivity": {
+   "name": "动检灵敏度",
+   "type": "int 1-5",
+   "risk": "write"
+  },
+  "human_detect.enable": {
+   "name": "人形检测",
+   "type": "bool",
+   "risk": "write"
+  },
+  "alarm_schedule": {
+   "name": "布防计划",
+   "type": "week[ [start,end] ]",
+   "risk": "write"
+  },
+  "night_vision": {
+   "name": "夜视模式",
+   "type": "enum{ir,full_color,smart}",
+   "risk": "write"
+  },
+  "smart_track": {
+   "name": "智能追踪",
+   "type": "bool",
+   "risk": "write"
+  },
+  "siren": {
+   "name": "声光警戒",
+   "type": "{enable,duration}",
+   "risk": "write"
+  },
+  "image_flip": {
+   "name": "画面翻转",
+   "type": "bool",
+   "risk": "write"
+  },
+  "sd_status": {
+   "name": "SD 卡状态",
+   "type": "enum{normal,none,error,full}",
+   "rw": "r"
+  }
+ },
+ "services": {
+  "ptz_move": {
+   "risk": "write"
+  },
+  "ptz_preset_goto": {
+   "risk": "write"
+  },
+  "format_sd": {
+   "risk": "forbidden_for_agent"
+  },
+  "reboot": {
+   "risk": "high"
+  },
+  "siren_trigger": {
+   "risk": "high"
+  }
+ },
+ "events": {
+  "motion": "画面变化",
+  "human": "有人出现",
+  "pet": "宠物出现",
+  "vehicle": "有车出现",
+  "fall": "跌倒",
+  "long_stay": "久坐/长时间未出现",
+  "package": "包裹",
+  "cry": "哭声",
+  "offline": "离线"
+ }
+}

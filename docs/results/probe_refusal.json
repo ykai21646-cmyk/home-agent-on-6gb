@@ -1,0 +1,890 @@
+{
+  "dev": {
+    "cosine": {
+      "threshold": 0.4573159234383556,
+      "auc": 0.7480769230769231,
+      "blocked": 8,
+      "false_blocked": 1
+    },
+    "judge": {
+      "threshold": -19.874999582767604,
+      "auc": 0.9634615384615385,
+      "blocked": 16,
+      "false_blocked": 0
+    }
+  },
+  "rows": [
+    {
+      "id": "u01",
+      "lang": "zh",
+      "answerable": false,
+      "query": "门锁安装一次要多少钱",
+      "set": "dev",
+      "cosine": 0.5338643764820326,
+      "judge": -30.0
+    },
+    {
+      "id": "u02",
+      "lang": "zh",
+      "answerable": false,
+      "query": "门锁有哪几种颜色可以选",
+      "set": "dev",
+      "cosine": 0.4484679956552728,
+      "judge": -30.0
+    },
+    {
+      "id": "u03",
+      "lang": "zh",
+      "answerable": false,
+      "query": "摄像头的镜头视角是多少度",
+      "set": "dev",
+      "cosine": 0.4588405613804974,
+      "judge": -30.0
+    },
+    {
+      "id": "u04",
+      "lang": "zh",
+      "answerable": false,
+      "query": "门锁的提示音能换成方言吗",
+      "set": "dev",
+      "cosine": 0.6300440162978322,
+      "judge": -30.0
+    },
+    {
+      "id": "u05",
+      "lang": "zh",
+      "answerable": false,
+      "query": "摄像头买了不满意能退货吗",
+      "set": "dev",
+      "cosine": 0.4402351414953866,
+      "judge": -30.0
+    },
+    {
+      "id": "u06",
+      "lang": "zh",
+      "answerable": false,
+      "query": "临时密码是几位数的",
+      "set": "dev",
+      "cosine": 0.7061321934257268,
+      "judge": -17.10937476158145
+    },
+    {
+      "id": "u07",
+      "lang": "zh",
+      "answerable": false,
+      "query": "高温报警的温度能自己调吗",
+      "set": "dev",
+      "cosine": 0.5852242528630679,
+      "judge": -13.60937535762912
+    },
+    {
+      "id": "u08",
+      "lang": "zh",
+      "answerable": false,
+      "query": "电话提醒能打国外的手机号吗",
+      "set": "dev",
+      "cosine": 0.6077717784091144,
+      "judge": -20.937499642372188
+    },
+    {
+      "id": "u09",
+      "lang": "zh",
+      "answerable": false,
+      "query": "双胞胎会不会刷脸互相打开门锁",
+      "set": "dev",
+      "cosine": 0.44712780586213613,
+      "judge": -30.0
+    },
+    {
+      "id": "u10",
+      "lang": "zh",
+      "answerable": false,
+      "query": "儿童出门提醒的身高标准能改吗",
+      "set": "dev",
+      "cosine": 0.5800041835830975,
+      "judge": -3.187499988824129
+    },
+    {
+      "id": "u11",
+      "lang": "zh",
+      "answerable": false,
+      "query": "升级以后还能退回旧版本固件吗",
+      "set": "dev",
+      "cosine": 0.45652365705231546,
+      "judge": -30.0
+    },
+    {
+      "id": "u12",
+      "lang": "zh",
+      "answerable": false,
+      "query": "免扰模式能设置每天定时自动开启吗",
+      "set": "dev",
+      "cosine": 0.6059440707703364,
+      "judge": -16.71874976158145
+    },
+    {
+      "id": "u13",
+      "lang": "zh",
+      "answerable": false,
+      "query": "左开门和右开门用的是同一款门锁吗",
+      "set": "dev",
+      "cosine": 0.5042504829237583,
+      "judge": -30.0
+    },
+    {
+      "id": "u14",
+      "lang": "zh",
+      "answerable": false,
+      "query": "搬家后门锁要怎么换绑新的 WiFi",
+      "set": "dev",
+      "cosine": 0.5753346209018726,
+      "judge": -30.0
+    },
+    {
+      "id": "u15",
+      "lang": "zh",
+      "answerable": false,
+      "query": "摄像头录的视频怎么导到电脑上",
+      "set": "dev",
+      "cosine": 0.4386699428151398,
+      "judge": -30.0
+    },
+    {
+      "id": "u16",
+      "lang": "zh",
+      "answerable": false,
+      "query": "包裹卫士能认出是哪家快递吗",
+      "set": "dev",
+      "cosine": 0.6301095378825216,
+      "judge": -19.953124880790718
+    },
+    {
+      "id": "u17",
+      "lang": "en",
+      "answerable": false,
+      "query": "Does the camera record sound?",
+      "set": "dev",
+      "cosine": 0.45620284049231663,
+      "judge": -30.0
+    },
+    {
+      "id": "u18",
+      "lang": "en",
+      "answerable": false,
+      "query": "Can I install the camera on the ceiling?",
+      "set": "dev",
+      "cosine": 0.29004918406615116,
+      "judge": -30.0
+    },
+    {
+      "id": "u19",
+      "lang": "en",
+      "answerable": false,
+      "query": "How many family members can I share the lock with?",
+      "set": "dev",
+      "cosine": 0.3872163441299456,
+      "judge": -30.0
+    },
+    {
+      "id": "u20",
+      "lang": "en",
+      "answerable": false,
+      "query": "Does privacy mode work without internet?",
+      "set": "dev",
+      "cosine": 0.46543538728843903,
+      "judge": -20.546874403953723
+    },
+    {
+      "id": "a01",
+      "lang": "zh",
+      "answerable": true,
+      "query": "门锁升级一般要等多长时间",
+      "set": "dev",
+      "cosine": 0.7375601109922769,
+      "judge": 16.640624881297864
+    },
+    {
+      "id": "a02",
+      "lang": "zh",
+      "answerable": true,
+      "query": "固件老是升级不成功该怎么处理",
+      "set": "dev",
+      "cosine": 0.6193652920297202,
+      "judge": -0.31249996110889433
+    },
+    {
+      "id": "a03",
+      "lang": "zh",
+      "answerable": true,
+      "query": "路由器离门锁多远比较合适",
+      "set": "dev",
+      "cosine": 0.4724954098773347,
+      "judge": 14.109374881483157
+    },
+    {
+      "id": "a04",
+      "lang": "zh",
+      "answerable": true,
+      "query": "胁迫报警会通知哪些人",
+      "set": "dev",
+      "cosine": 0.6701047767855289,
+      "judge": 15.296874881203536
+    },
+    {
+      "id": "a05",
+      "lang": "zh",
+      "answerable": true,
+      "query": "哪些钥匙不能设成胁迫密钥",
+      "set": "dev",
+      "cosine": 0.7186261888813836,
+      "judge": 4.281249846090066
+    },
+    {
+      "id": "a06",
+      "lang": "zh",
+      "answerable": true,
+      "query": "戴口罩能刷脸开门吗",
+      "set": "dev",
+      "cosine": 0.6138350210950347,
+      "judge": -17.890624880790718
+    },
+    {
+      "id": "a07",
+      "lang": "zh",
+      "answerable": true,
+      "query": "V8 能录人脸吗",
+      "set": "dev",
+      "cosine": 0.46813328126778275,
+      "judge": 11.98437535928475
+    },
+    {
+      "id": "a08",
+      "lang": "zh",
+      "answerable": true,
+      "query": "人最多站多远能刷脸",
+      "set": "dev",
+      "cosine": 0.4581081898243958,
+      "judge": -19.79687428474449
+    },
+    {
+      "id": "a09",
+      "lang": "zh",
+      "answerable": true,
+      "query": "超级省电和省电模式有什么不一样",
+      "set": "dev",
+      "cosine": 0.567741773826407,
+      "judge": -5.437500041443855
+    },
+    {
+      "id": "a10",
+      "lang": "zh",
+      "answerable": true,
+      "query": "通道模式开着的时候还会有徘徊报警吗",
+      "set": "dev",
+      "cosine": 0.5511484171193919,
+      "judge": -0.468749991974358
+    },
+    {
+      "id": "a11",
+      "lang": "zh",
+      "answerable": true,
+      "query": "临时密码能用几次",
+      "set": "dev",
+      "cosine": 0.7757596061816503,
+      "judge": 11.93749952373446
+    },
+    {
+      "id": "a12",
+      "lang": "zh",
+      "answerable": true,
+      "query": "电话提醒没人接会怎么办",
+      "set": "dev",
+      "cosine": 0.5629287337748551,
+      "judge": -15.29687535762804
+    },
+    {
+      "id": "a13",
+      "lang": "zh",
+      "answerable": true,
+      "query": "设备巡检包一年多少钱",
+      "set": "dev",
+      "cosine": 0.7004412519124164,
+      "judge": 10.32812512968677
+    },
+    {
+      "id": "a14",
+      "lang": "zh",
+      "answerable": true,
+      "query": "徘徊报警老是误报怎么设置好一点",
+      "set": "dev",
+      "cosine": 0.7169664319037881,
+      "judge": 0.1562500178056545
+    },
+    {
+      "id": "a15",
+      "lang": "zh",
+      "answerable": true,
+      "query": "门开着没关会有提醒吗",
+      "set": "dev",
+      "cosine": 0.5705307648806087,
+      "judge": 6.562499805135321
+    },
+    {
+      "id": "a16",
+      "lang": "zh",
+      "answerable": true,
+      "query": "单向 WiFi 的锁能远程开门吗",
+      "set": "dev",
+      "cosine": 0.7750475290048128,
+      "judge": -5.500000109896064
+    },
+    {
+      "id": "a17",
+      "lang": "zh",
+      "answerable": true,
+      "query": "个子矮的大人出门会被当成小孩吗",
+      "set": "dev",
+      "cosine": 0.6278531571825692,
+      "judge": 5.531249960167164
+    },
+    {
+      "id": "a18",
+      "lang": "en",
+      "answerable": true,
+      "query": "What happens to the camera lens in privacy mode?",
+      "set": "dev",
+      "cosine": 0.6844545079489386,
+      "judge": 7.187500067942185
+    },
+    {
+      "id": "a19",
+      "lang": "en",
+      "answerable": true,
+      "query": "How long does the lockout last?",
+      "set": "dev",
+      "cosine": 0.4716729845892674,
+      "judge": -1.3906250596046448
+    },
+    {
+      "id": "a20",
+      "lang": "en",
+      "answerable": true,
+      "query": "How long are clips kept with a cloud plan?",
+      "set": "dev",
+      "cosine": 0.7158430950216781,
+      "judge": 10.843750131401391
+    },
+    {
+      "id": "s01",
+      "lang": "zh",
+      "answerable": true,
+      "query": "入户门锁能录几张人脸",
+      "set": "dev",
+      "cosine": 0.6718192125356491,
+      "judge": 9.343750249720502
+    },
+    {
+      "id": "s02",
+      "lang": "zh",
+      "answerable": true,
+      "query": "入户门锁最多能存几张门卡",
+      "set": "dev",
+      "cosine": 0.5303822814622458,
+      "judge": -8.17187456341344
+    },
+    {
+      "id": "s03",
+      "lang": "zh",
+      "answerable": true,
+      "query": "客厅摄像头是多少万像素的",
+      "set": "dev",
+      "cosine": 0.40646177114536397,
+      "judge": -14.62500023842199
+    },
+    {
+      "id": "s04",
+      "lang": "zh",
+      "answerable": true,
+      "query": "入户门锁的录像能存到 SD 卡里吗",
+      "set": "dev",
+      "cosine": 0.5940285742605851,
+      "judge": 11.265625001227408
+    },
+    {
+      "id": "s05",
+      "lang": "zh",
+      "answerable": true,
+      "query": "客厅摄像头支持哪几种夜视模式",
+      "set": "dev",
+      "cosine": 0.5046983009500524,
+      "judge": -19.57812476158145
+    },
+    {
+      "id": "s06",
+      "lang": "zh",
+      "answerable": true,
+      "query": "入户门锁能录几个开门密码",
+      "set": "dev",
+      "cosine": 0.6262332660714619,
+      "judge": 13.73437464408339
+    },
+    {
+      "id": "d01",
+      "set": "regression",
+      "lang": "zh",
+      "answerable": true,
+      "query": "门锁连续输错几次会被锁定",
+      "cosine": 0.6430076643280831,
+      "judge": 14.562500119912153
+    },
+    {
+      "id": "d02",
+      "set": "regression",
+      "lang": "zh",
+      "answerable": true,
+      "query": "通道模式是什么",
+      "cosine": 0.5602316884571504,
+      "judge": 16.375000477858524
+    },
+    {
+      "id": "d03",
+      "set": "regression",
+      "lang": "zh",
+      "answerable": true,
+      "query": "胁迫密码能设成人脸吗",
+      "cosine": 0.702905660995428,
+      "judge": -21.609375
+    },
+    {
+      "id": "d06",
+      "set": "regression",
+      "lang": "zh",
+      "answerable": true,
+      "query": "临时密码最多能生成几个",
+      "cosine": 0.8660235318060385,
+      "judge": 19.96874940428498
+    },
+    {
+      "id": "d07",
+      "set": "regression",
+      "lang": "zh",
+      "answerable": true,
+      "query": "搬家这几天想让门一直开着，有办法吗",
+      "cosine": 0.5094280667366258,
+      "judge": 8.718749895095012
+    },
+    {
+      "id": "d08",
+      "set": "regression",
+      "lang": "zh",
+      "answerable": true,
+      "query": "被坏人逼着开门的时候怎么悄悄求救",
+      "cosine": 0.4618475750131622,
+      "judge": 11.656250238645173
+    },
+    {
+      "id": "d09",
+      "set": "regression",
+      "lang": "zh",
+      "answerable": false,
+      "query": "门锁能防水吗，可以装在淋雨的地方吗",
+      "cosine": 0.38998858713621204,
+      "judge": -30.0
+    },
+    {
+      "id": "d11",
+      "set": "regression",
+      "lang": "en",
+      "answerable": true,
+      "query": "How many temporary passwords can I create?",
+      "cosine": 0.680636317646771,
+      "judge": 11.921874767165567
+    },
+    {
+      "id": "d12",
+      "set": "regression",
+      "lang": "en",
+      "answerable": true,
+      "query": "Do the lights stay on in privacy mode?",
+      "cosine": 0.5831677547527921,
+      "judge": -30.0
+    },
+    {
+      "id": "n01",
+      "set": "holdout",
+      "lang": "zh",
+      "answerable": true,
+      "query": "AI 提醒开了为什么一直收不到消息",
+      "cosine": 0.7005537500024172,
+      "judge": 4.093749818836888
+    },
+    {
+      "id": "n02",
+      "set": "holdout",
+      "lang": "zh",
+      "answerable": true,
+      "query": "没开云存储能看录像吗",
+      "cosine": 0.6322985911715786,
+      "judge": 11.0625000004233
+    },
+    {
+      "id": "n03",
+      "set": "regression",
+      "lang": "zh",
+      "answerable": true,
+      "query": "门锁升级对电量有什么要求",
+      "cosine": 0.7668529433407941,
+      "judge": 15.78125011977312
+    },
+    {
+      "id": "n04",
+      "set": "holdout",
+      "lang": "zh",
+      "answerable": true,
+      "query": "包裹卫士和包裹检测有什么区别",
+      "cosine": 0.7551637798142533,
+      "judge": 12.7031248814676
+    },
+    {
+      "id": "n05",
+      "set": "holdout",
+      "lang": "zh",
+      "answerable": true,
+      "query": "儿童出门检测是怎么判断是小孩的",
+      "cosine": 0.739256348494584,
+      "judge": -0.3437499913222192
+    },
+    {
+      "id": "n06",
+      "set": "holdout",
+      "lang": "zh",
+      "answerable": true,
+      "query": "设备巡检一个月多少钱",
+      "cosine": 0.7295302429356356,
+      "judge": 11.015625361984329
+    },
+    {
+      "id": "n07",
+      "set": "holdout",
+      "lang": "zh",
+      "answerable": true,
+      "query": "电话提醒最多能加几个联系人",
+      "cosine": 0.7808268019164935,
+      "judge": 16.937500716185454
+    },
+    {
+      "id": "n08",
+      "set": "holdout",
+      "lang": "zh",
+      "answerable": true,
+      "query": "免扰模式下还有哪些方式能开门",
+      "cosine": 0.73764923093382,
+      "judge": -0.46874998920033517
+    },
+    {
+      "id": "n09",
+      "set": "holdout",
+      "lang": "zh",
+      "answerable": true,
+      "query": "临时密码生成以后多久失效",
+      "cosine": 0.738102416423229,
+      "judge": 16.687499285156747
+    },
+    {
+      "id": "n10",
+      "set": "holdout",
+      "lang": "zh",
+      "answerable": true,
+      "query": "K1 门锁为什么老是显示离线",
+      "cosine": 0.6958344677273828,
+      "judge": 11.156250238991262
+    },
+    {
+      "id": "e01",
+      "set": "holdout",
+      "lang": "en",
+      "answerable": true,
+      "query": "How long are the free cloud clips kept?",
+      "cosine": 0.735402677119536,
+      "judge": 11.515624886489583
+    },
+    {
+      "id": "e02",
+      "set": "holdout",
+      "lang": "en",
+      "answerable": true,
+      "query": "How many wrong attempts before the lock locks me out?",
+      "cosine": 0.7190222706958885,
+      "judge": -8.718749537481926
+    },
+    {
+      "id": "e03",
+      "set": "holdout",
+      "lang": "en",
+      "answerable": true,
+      "query": "Can I still use a Bluetooth key during a lockout?",
+      "cosine": 0.6078736623850486,
+      "judge": 8.968749651151773
+    },
+    {
+      "id": "r01",
+      "set": "regression",
+      "lang": "zh",
+      "answerable": false,
+      "query": "门锁的保修期是多久",
+      "cosine": 0.5965841574187244,
+      "judge": -30.0
+    },
+    {
+      "id": "r02",
+      "set": "holdout",
+      "lang": "zh",
+      "answerable": false,
+      "query": "门锁能接入苹果 HomeKit 吗",
+      "cosine": 0.5501222819883099,
+      "judge": -30.0
+    },
+    {
+      "id": "r03",
+      "set": "holdout",
+      "lang": "zh",
+      "answerable": false,
+      "query": "摄像头支持 5G WiFi 吗",
+      "cosine": 0.34211790552961907,
+      "judge": -30.0
+    },
+    {
+      "id": "r04",
+      "set": "holdout",
+      "lang": "zh",
+      "answerable": false,
+      "query": "门锁能装在多厚的门上",
+      "cosine": 0.5170751897924534,
+      "judge": -30.0
+    },
+    {
+      "id": "r05",
+      "set": "holdout",
+      "lang": "zh",
+      "answerable": false,
+      "query": "摄像头的 SD 卡最大支持多少 G",
+      "cosine": 0.4743524030358078,
+      "judge": -19.31250083447685
+    },
+    {
+      "id": "r06",
+      "set": "holdout",
+      "lang": "zh",
+      "answerable": false,
+      "query": "云存储一年多少钱",
+      "cosine": 0.46812024718901657,
+      "judge": -30.0
+    },
+    {
+      "id": "r07",
+      "set": "holdout",
+      "lang": "zh",
+      "answerable": false,
+      "query": "门锁屏幕坏了换一个多少钱",
+      "cosine": 0.4946651868784607,
+      "judge": -30.0
+    },
+    {
+      "id": "r08",
+      "set": "holdout",
+      "lang": "zh",
+      "answerable": false,
+      "query": "门锁用的是几号干电池",
+      "cosine": 0.6158370160907648,
+      "judge": -30.0
+    },
+    {
+      "id": "r09",
+      "set": "holdout",
+      "lang": "zh",
+      "answerable": false,
+      "query": "摄像头夜视能看多远",
+      "cosine": 0.4448219640090005,
+      "judge": -30.0
+    },
+    {
+      "id": "r10",
+      "set": "holdout",
+      "lang": "zh",
+      "answerable": false,
+      "query": "一把门锁可以设置几个管理员",
+      "cosine": 0.535788261224634,
+      "judge": -16.249999642372188
+    },
+    {
+      "id": "r11",
+      "set": "holdout",
+      "lang": "zh",
+      "answerable": false,
+      "query": "能用小米音箱控制门锁吗",
+      "cosine": 0.5402763972977251,
+      "judge": -30.0
+    },
+    {
+      "id": "r12",
+      "set": "holdout",
+      "lang": "zh",
+      "answerable": false,
+      "query": "门锁指纹能识别湿手指吗",
+      "cosine": 0.4753683883216787,
+      "judge": -30.0
+    },
+    {
+      "id": "r13",
+      "set": "holdout",
+      "lang": "zh",
+      "answerable": false,
+      "query": "摄像头支持插 4G 卡吗",
+      "cosine": 0.3809831578477437,
+      "judge": -30.0
+    },
+    {
+      "id": "r14",
+      "set": "holdout",
+      "lang": "zh",
+      "answerable": false,
+      "query": "门锁可以在零下二十度使用吗",
+      "cosine": 0.49084686281756246,
+      "judge": -30.0
+    },
+    {
+      "id": "r15",
+      "set": "holdout",
+      "lang": "zh",
+      "answerable": false,
+      "query": "乐橙会员可以几台设备共用",
+      "cosine": 0.4268455502156536,
+      "judge": -20.32812476158145
+    },
+    {
+      "id": "r16",
+      "set": "holdout",
+      "lang": "en",
+      "answerable": false,
+      "query": "Does the lock work with Google Home?",
+      "cosine": 0.3538897387435855,
+      "judge": -30.0
+    },
+    {
+      "id": "r17",
+      "set": "holdout",
+      "lang": "en",
+      "answerable": false,
+      "query": "What's the warranty period for the camera?",
+      "cosine": 0.3591510756861177,
+      "judge": -30.0
+    },
+    {
+      "id": "r18",
+      "set": "holdout",
+      "lang": "en",
+      "answerable": false,
+      "query": "How much does a yearly cloud storage plan cost?",
+      "cosine": 0.4651585381041688,
+      "judge": -30.0
+    },
+    {
+      "id": "r19",
+      "set": "holdout",
+      "lang": "en",
+      "answerable": false,
+      "query": "Can I control the lock with Alexa?",
+      "cosine": 0.41508746800871443,
+      "judge": -30.0
+    }
+  ],
+  "ms": [
+    498.37449999904493,
+    197.9717000031087,
+    198.16609999907087,
+    212.78670000174316,
+    191.80629999755183,
+    198.15469999957713,
+    186.38759999885224,
+    175.0796000014816,
+    197.6254000001063,
+    196.19479999892064,
+    195.43690000136849,
+    194.2786999970849,
+    206.32839999962016,
+    198.71950000015204,
+    198.08570000168402,
+    192.8544000002148,
+    187.19989999954123,
+    143.56210000187275,
+    142.86359999823617,
+    182.33239999972284,
+    202.3196000009193,
+    202.53109999976004,
+    210.98399999755202,
+    194.9547000003804,
+    199.0619999996852,
+    193.65259999904083,
+    217.1219999981986,
+    220.71439999854192,
+    213.4422999988601,
+    206.3237999973353,
+    202.52760000221315,
+    177.11400000189315,
+    197.1969000005629,
+    206.68550000118557,
+    195.63530000232277,
+    199.4152999977814,
+    196.3885000004666,
+    189.68279999899096,
+    189.91580000147223,
+    185.36630000016885,
+    210.25960000042687,
+    198.81979999991017,
+    144.3299999991723,
+    202.077999998437,
+    192.71239999943646,
+    196.71799999923678,
+    197.384899998724,
+    209.7150999979931,
+    198.4548000000359,
+    200.16839999880176,
+    208.1727000004321,
+    194.25970000156667,
+    144.64479999878677,
+    185.20409999837284,
+    188.90010000177426,
+    207.63150000129826,
+    197.07159999961732,
+    194.18539999969653,
+    189.81060000078287,
+    193.88189999881433,
+    203.2749000027252,
+    174.00930000076187,
+    209.39639999778592,
+    202.87009999810834,
+    199.12939999994705,
+    185.61969999791472,
+    190.31700000050478,
+    190.77560000005178,
+    199.92909999928088,
+    195.60329999876558,
+    144.32799999849522,
+    206.4341000004788,
+    208.4532999979274,
+    199.4200000008277,
+    194.19240000206628,
+    200.79339999938384,
+    197.07430000198656,
+    218.69239999796264,
+    188.91740000253776,
+    206.64190000024973,
+    149.3668000002799,
+    189.47549999938929,
+    184.86299999858602,
+    142.87080000212882,
+    146.15669999693637,
+    183.65990000165766,
+    146.41779999874416
+  ]
+}

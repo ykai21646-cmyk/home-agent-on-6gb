@@ -1,0 +1,155 @@
+[
+ {
+  "model": "TP7s",
+  "category": "ipc",
+  "online_model": "always_on",
+  "features": {
+   "ptz": true,
+   "privacy_mode": true,
+   "motion_detect": true,
+   "human_detect": true,
+   "pet_detect": true,
+   "vehicle_detect": false,
+   "smart_track": true,
+   "two_way_talk": true,
+   "siren": true,
+   "night_vision": [
+    "ir",
+    "full_color",
+    "smart"
+   ],
+   "storage": [
+    "cloud",
+    "sd"
+   ],
+   "resolution": "4MP",
+   "free_8s_cloud": true
+  }
+ },
+ {
+  "model": "Cruiser 2",
+  "category": "ipc",
+  "online_model": "always_on",
+  "features": {
+   "ptz": true,
+   "outdoor": true,
+   "privacy_mode": true,
+   "motion_detect": true,
+   "human_detect": true,
+   "vehicle_detect": true,
+   "smart_track": true,
+   "siren": true,
+   "spotlight": true,
+   "two_way_talk": true,
+   "night_vision": [
+    "ir",
+    "full_color",
+    "smart"
+   ],
+   "storage": [
+    "cloud",
+    "sd"
+   ],
+   "resolution": "5MP"
+  }
+ },
+ {
+  "model": "Rex 3D",
+  "category": "ipc",
+  "online_model": "always_on",
+  "features": {
+   "ptz": true,
+   "privacy_mode": true,
+   "motion_detect": true,
+   "human_detect": true,
+   "pet_detect": true,
+   "fall_detect": true,
+   "sound_detect": [
+    "cry",
+    "abnormal"
+   ],
+   "smart_track": true,
+   "two_way_talk": true,
+   "storage": [
+    "cloud",
+    "sd"
+   ],
+   "resolution": "5MP"
+  }
+ },
+ {
+  "model": "Cell Go",
+  "category": "ipc",
+  "online_model": "keepalive_sleep",
+  "features": {
+   "battery": true,
+   "pir": true,
+   "human_detect": true,
+   "power_mode": [
+    "auto",
+    "performance",
+    "power_saving",
+    "super_power_saving"
+   ],
+   "two_way_talk": true,
+   "storage": [
+    "cloud",
+    "sd"
+   ],
+   "resolution": "3MP"
+  }
+ },
+ {
+  "model": "DB60",
+  "category": "doorbell",
+  "online_model": "keepalive_sleep",
+  "features": {
+   "battery": true,
+   "pir": true,
+   "doorbell_call": true,
+   "quick_reply": true,
+   "package_detect": true,
+   "power_mode": [
+    "auto",
+    "performance",
+    "power_saving",
+    "super_power_saving"
+   ],
+   "storage": [
+    "cloud",
+    "sd"
+   ]
+  }
+ },
+ {
+  "model": "NVR (Agent)",
+  "category": "nvr",
+  "online_model": "always_on",
+  "features": {
+   "channels": 8,
+   "local_agent": true,
+   "attribute_search": [
+    "person",
+    "vehicle"
+   ],
+   "face_recognition": true,
+   "storage": [
+    "hdd"
+   ]
+  }
+ },
+ {
+  "model": "Smart Hub",
+  "category": "hub",
+  "online_model": "always_on",
+  "features": {
+   "channels": 6,
+   "local_ai": true,
+   "visitor_face": true,
+   "cross_camera_track": true,
+   "storage": [
+    "sd"
+   ]
+  }
+ }
+]

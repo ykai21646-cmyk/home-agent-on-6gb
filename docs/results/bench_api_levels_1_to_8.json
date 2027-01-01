@@ -1,0 +1,3330 @@
+{
+ "target": "api",
+ "model": "qwen2.5-3b",
+ "tag": "final",
+ "note": "插电，最佳性能，4096，前缀缓存开，拒答判断开",
+ "requests": 100,
+ "started_at": "2026-12-31 20:57:34",
+ "levels": [
+  {
+   "concurrency": 1,
+   "requests": 100,
+   "failed": 0,
+   "ttft_p50_ms": 454.3,
+   "ttft_p95_ms": 809.8,
+   "total_p50_ms": 1020.2,
+   "total_p95_ms": 2024.5,
+   "tpot_p50_ms": 10.4,
+   "requests_per_s": 0.8,
+   "output_tokens_per_s": 58.4,
+   "prompt_tokens_p50": 1987.0,
+   "by_kind": {
+    "knowledge": {
+     "n": 68,
+     "ttft_p50_ms": 370.00070000067353,
+     "ttft_p95_ms": 626.248199998372
+    },
+    "status": {
+     "n": 32,
+     "ttft_p50_ms": 743.2913999982702,
+     "ttft_p95_ms": 831.8746000004467
+    }
+   },
+   "errors": [],
+   "prefix_hit_rate": 0.8705836153428581,
+   "preemptions": 0,
+   "samples": [
+    {
+     "kind": "knowledge",
+     "ttft_ms": 364.8926999994728,
+     "total_ms": 1891.1554000005708,
+     "tokens": 150,
+     "prompt_tokens": 1960,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 504.7119000009843,
+     "total_ms": 1402.7887000011106,
+     "tokens": 88,
+     "prompt_tokens": 1988,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 313.42790000053355,
+     "total_ms": 3305.0800999990315,
+     "tokens": 233,
+     "prompt_tokens": 6857,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 788.5635999991791,
+     "total_ms": 912.3379000011482,
+     "tokens": 35,
+     "prompt_tokens": 4408,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 693.8786999999138,
+     "total_ms": 1085.8872999997402,
+     "tokens": 62,
+     "prompt_tokens": 4138,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 649.2662999989989,
+     "total_ms": 659.3181999996887,
+     "tokens": 0,
+     "prompt_tokens": 0,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 459.3511999992188,
+     "total_ms": 1183.8887999983854,
+     "tokens": 71,
+     "prompt_tokens": 1991,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 454.3262000006507,
+     "total_ms": 964.1178000019863,
+     "tokens": 50,
+     "prompt_tokens": 1931,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 303.850299998885,
+     "total_ms": 1028.819499999372,
+     "tokens": 71,
+     "prompt_tokens": 1953,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 320.82310000259895,
+     "total_ms": 990.7658000010997,
+     "tokens": 39,
+     "prompt_tokens": 4416,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 452.2495999990497,
+     "total_ms": 462.5089000001026,
+     "tokens": 0,
+     "prompt_tokens": 0,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 277.90860000095563,
+     "total_ms": 751.011299998936,
+     "tokens": 47,
+     "prompt_tokens": 1931,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 442.03420000121696,
+     "total_ms": 1344.3595000026107,
+     "tokens": 88,
+     "prompt_tokens": 1988,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 584.8794999983511,
+     "total_ms": 2024.5020000002114,
+     "tokens": 140,
+     "prompt_tokens": 1962,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 806.1601999979757,
+     "total_ms": 927.188900001056,
+     "tokens": 35,
+     "prompt_tokens": 4410,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 796.8817000000854,
+     "total_ms": 1081.7348000018683,
+     "tokens": 51,
+     "prompt_tokens": 4408,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 390.28049999978975,
+     "total_ms": 1119.682600001397,
+     "tokens": 71,
+     "prompt_tokens": 1961,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 453.3771999995224,
+     "total_ms": 881.4582000013615,
+     "tokens": 42,
+     "prompt_tokens": 1959,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 324.7931999976572,
+     "total_ms": 1353.31159999987,
+     "tokens": 83,
+     "prompt_tokens": 4169,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 372.3115000029793,
+     "total_ms": 785.3907999997318,
+     "tokens": 40,
+     "prompt_tokens": 1993,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 743.2913999982702,
+     "total_ms": 842.7109000003838,
+     "tokens": 34,
+     "prompt_tokens": 4139,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 229.23979999904986,
+     "total_ms": 230.6773999989673,
+     "tokens": 0,
+     "prompt_tokens": 0,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 355.9534000014537,
+     "total_ms": 837.6167999995232,
+     "tokens": 47,
+     "prompt_tokens": 1931,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 294.49659999954747,
+     "total_ms": 549.1036999992502,
+     "tokens": 25,
+     "prompt_tokens": 1933,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 315.9019000013359,
+     "total_ms": 1047.761800000444,
+     "tokens": 71,
+     "prompt_tokens": 1953,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 583.1842999978107,
+     "total_ms": 4295.264899999893,
+     "tokens": 320,
+     "prompt_tokens": 4167,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 370.6111999999848,
+     "total_ms": 843.9743000017188,
+     "tokens": 46,
+     "prompt_tokens": 1927,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 331.95700000214856,
+     "total_ms": 2019.5683000019926,
+     "tokens": 146,
+     "prompt_tokens": 4201,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 751.9103999984509,
+     "total_ms": 852.6521999992838,
+     "tokens": 34,
+     "prompt_tokens": 4139,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 536.0641999977815,
+     "total_ms": 1034.1924999993353,
+     "tokens": 50,
+     "prompt_tokens": 1864,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 300.33759999787435,
+     "total_ms": 1129.1333999979543,
+     "tokens": 82,
+     "prompt_tokens": 1877,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 790.0136999996903,
+     "total_ms": 932.0552999997744,
+     "tokens": 37,
+     "prompt_tokens": 4410,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 702.4071000014374,
+     "total_ms": 920.146600001317,
+     "tokens": 45,
+     "prompt_tokens": 4138,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 322.7571999996144,
+     "total_ms": 1123.8327999999456,
+     "tokens": 78,
+     "prompt_tokens": 1960,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 369.5711000000301,
+     "total_ms": 3997.6477999989584,
+     "tokens": 320,
+     "prompt_tokens": 4167,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 570.9826000020257,
+     "total_ms": 1177.42139999973,
+     "tokens": 59,
+     "prompt_tokens": 1971,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 722.900099997787,
+     "total_ms": 967.7535999981046,
+     "tokens": 47,
+     "prompt_tokens": 4138,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 501.2910000004922,
+     "total_ms": 1200.63300000038,
+     "tokens": 68,
+     "prompt_tokens": 1958,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 582.5589000014588,
+     "total_ms": 591.7805999997654,
+     "tokens": 0,
+     "prompt_tokens": 0,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 680.7846999981848,
+     "total_ms": 929.5692999985476,
+     "tokens": 48,
+     "prompt_tokens": 4138,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 528.1653999991249,
+     "total_ms": 1239.762299999711,
+     "tokens": 69,
+     "prompt_tokens": 1932,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 331.2997000030009,
+     "total_ms": 967.5304000011238,
+     "tokens": 62,
+     "prompt_tokens": 1977,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 529.2097999990801,
+     "total_ms": 1242.0386000012513,
+     "tokens": 69,
+     "prompt_tokens": 1939,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 287.90749999825493,
+     "total_ms": 1443.4928000009677,
+     "tokens": 112,
+     "prompt_tokens": 1993,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 683.3545999979833,
+     "total_ms": 684.2359000002034,
+     "tokens": 38,
+     "prompt_tokens": 1877,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 335.87469999838504,
+     "total_ms": 920.8770000004733,
+     "tokens": 57,
+     "prompt_tokens": 1961,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 329.6043999980611,
+     "total_ms": 828.7705000002461,
+     "tokens": 50,
+     "prompt_tokens": 1864,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 831.2536000012187,
+     "total_ms": 972.9105000005802,
+     "tokens": 37,
+     "prompt_tokens": 4410,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 730.4289999992761,
+     "total_ms": 1048.2554999980493,
+     "tokens": 54,
+     "prompt_tokens": 4138,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 718.0494000022009,
+     "total_ms": 812.9722000012407,
+     "tokens": 34,
+     "prompt_tokens": 4139,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 809.8308999979054,
+     "total_ms": 1075.721799999883,
+     "tokens": 49,
+     "prompt_tokens": 4408,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 782.2420999982569,
+     "total_ms": 894.0498999982083,
+     "tokens": 34,
+     "prompt_tokens": 4408,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 358.12779999832856,
+     "total_ms": 1261.9878999976208,
+     "tokens": 87,
+     "prompt_tokens": 1958,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 361.5042000019457,
+     "total_ms": 1075.204600001598,
+     "tokens": 69,
+     "prompt_tokens": 1932,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 706.4972000007401,
+     "total_ms": 806.6713999978674,
+     "tokens": 34,
+     "prompt_tokens": 4139,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 299.37790000258246,
+     "total_ms": 485.6762000017625,
+     "tokens": 19,
+     "prompt_tokens": 1877,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 784.6967999976187,
+     "total_ms": 937.3005999987072,
+     "tokens": 38,
+     "prompt_tokens": 4410,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 325.48099999985425,
+     "total_ms": 1498.1910000024072,
+     "tokens": 112,
+     "prompt_tokens": 1931,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 780.7342999985849,
+     "total_ms": 881.7054999999527,
+     "tokens": 34,
+     "prompt_tokens": 4139,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 699.1085999979987,
+     "total_ms": 1116.2503999985347,
+     "tokens": 64,
+     "prompt_tokens": 4138,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 831.8746000004467,
+     "total_ms": 912.7985999984958,
+     "tokens": 31,
+     "prompt_tokens": 4408,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 812.9894000012428,
+     "total_ms": 894.3847000009555,
+     "tokens": 31,
+     "prompt_tokens": 4408,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 823.001299999305,
+     "total_ms": 902.5766999984626,
+     "tokens": 31,
+     "prompt_tokens": 4408,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 370.00070000067353,
+     "total_ms": 1221.1443000014697,
+     "tokens": 82,
+     "prompt_tokens": 2016,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 626.248199998372,
+     "total_ms": 1684.5205999998143,
+     "tokens": 101,
+     "prompt_tokens": 1923,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 350.6049999996321,
+     "total_ms": 361.0480999996071,
+     "tokens": 0,
+     "prompt_tokens": 0,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 626.2347000010777,
+     "total_ms": 2247.136500001943,
+     "tokens": 156,
+     "prompt_tokens": 1960,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 411.86589999779244,
+     "total_ms": 842.4694999994244,
+     "tokens": 42,
+     "prompt_tokens": 1959,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 726.8151000025682,
+     "total_ms": 986.4087000023574,
+     "tokens": 49,
+     "prompt_tokens": 4138,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 786.2716999989061,
+     "total_ms": 1020.2298000003793,
+     "tokens": 46,
+     "prompt_tokens": 4140,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 339.563100002124,
+     "total_ms": 1635.3844000004756,
+     "tokens": 117,
+     "prompt_tokens": 3842,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 594.5729000013671,
+     "total_ms": 1399.979699999676,
+     "tokens": 77,
+     "prompt_tokens": 1987,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 365.60239999744226,
+     "total_ms": 928.2968999978038,
+     "tokens": 55,
+     "prompt_tokens": 1961,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 433.1640000018524,
+     "total_ms": 1534.7680000013497,
+     "tokens": 96,
+     "prompt_tokens": 3847,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 413.10130000056233,
+     "total_ms": 899.2815999990853,
+     "tokens": 46,
+     "prompt_tokens": 1927,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 342.58179999960703,
+     "total_ms": 1331.2728000018978,
+     "tokens": 92,
+     "prompt_tokens": 1987,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 475.2431999986584,
+     "total_ms": 1352.0481000014115,
+     "tokens": 81,
+     "prompt_tokens": 1927,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 727.3558999986562,
+     "total_ms": 987.7307999995537,
+     "tokens": 48,
+     "prompt_tokens": 4138,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 744.2965000009281,
+     "total_ms": 961.5707000011753,
+     "tokens": 44,
+     "prompt_tokens": 4138,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 328.52359999742475,
+     "total_ms": 340.08449999964796,
+     "tokens": 0,
+     "prompt_tokens": 0,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 299.7553999994125,
+     "total_ms": 1822.863100001996,
+     "tokens": 128,
+     "prompt_tokens": 4170,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 303.7618000016664,
+     "total_ms": 723.002800001268,
+     "tokens": 41,
+     "prompt_tokens": 1961,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 856.5135000026203,
+     "total_ms": 977.6348000013968,
+     "tokens": 35,
+     "prompt_tokens": 4408,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 476.39629999684985,
+     "total_ms": 1214.1314999971655,
+     "tokens": 71,
+     "prompt_tokens": 1953,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 736.8158999997831,
+     "total_ms": 995.0376999986474,
+     "tokens": 48,
+     "prompt_tokens": 4138,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 328.4036000004562,
+     "total_ms": 730.9280999979819,
+     "tokens": 39,
+     "prompt_tokens": 1959,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 352.94839999914984,
+     "total_ms": 1041.6149999982736,
+     "tokens": 67,
+     "prompt_tokens": 1987,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 381.7591999977594,
+     "total_ms": 1113.9886999990267,
+     "tokens": 70,
+     "prompt_tokens": 1987,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 723.2200999969791,
+     "total_ms": 1186.996199998248,
+     "tokens": 68,
+     "prompt_tokens": 4138,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 443.8875999985612,
+     "total_ms": 974.6412999993481,
+     "tokens": 51,
+     "prompt_tokens": 1958,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 579.0762000033283,
+     "total_ms": 3666.861500001687,
+     "tokens": 295,
+     "prompt_tokens": 1964,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 642.7765000007639,
+     "total_ms": 1361.0109000001103,
+     "tokens": 69,
+     "prompt_tokens": 1907,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 290.8683999994537,
+     "total_ms": 1549.1533999993408,
+     "tokens": 99,
+     "prompt_tokens": 4184,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 336.33890000055544,
+     "total_ms": 1161.717500002851,
+     "tokens": 78,
+     "prompt_tokens": 1977,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 573.0904000010923,
+     "total_ms": 2009.387099999003,
+     "tokens": 135,
+     "prompt_tokens": 1988,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 389.3917999994301,
+     "total_ms": 1059.7019999986514,
+     "tokens": 64,
+     "prompt_tokens": 1987,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 714.1687999974238,
+     "total_ms": 983.9704999976675,
+     "tokens": 49,
+     "prompt_tokens": 4138,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 297.5025999985519,
+     "total_ms": 1153.7003999983426,
+     "tokens": 73,
+     "prompt_tokens": 3827,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 397.5873999988835,
+     "total_ms": 1398.1136000002152,
+     "tokens": 93,
+     "prompt_tokens": 1958,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 296.23089999950025,
+     "total_ms": 1013.5163000013563,
+     "tokens": 40,
+     "prompt_tokens": 4416,
+     "error": ""
+    }
+   ]
+  },
+  {
+   "concurrency": 2,
+   "requests": 100,
+   "failed": 0,
+   "ttft_p50_ms": 569.3,
+   "ttft_p95_ms": 1100.1,
+   "total_p50_ms": 1274.5,
+   "total_p95_ms": 2544.2,
+   "tpot_p50_ms": 12.1,
+   "requests_per_s": 1.4,
+   "output_tokens_per_s": 88.0,
+   "prompt_tokens_p50": 1987.0,
+   "by_kind": {
+    "knowledge": {
+     "n": 68,
+     "ttft_p50_ms": 438.0998000015097,
+     "ttft_p95_ms": 771.6356000019005
+    },
+    "status": {
+     "n": 32,
+     "ttft_p50_ms": 965.8548000006704,
+     "ttft_p95_ms": 1234.6491000025708
+    }
+   },
+   "errors": [],
+   "prefix_hit_rate": 0.8695026373298461,
+   "preemptions": 0,
+   "samples": [
+    {
+     "kind": "knowledge",
+     "ttft_ms": 380.0329000005149,
+     "total_ms": 1156.4622999976564,
+     "tokens": 42,
+     "prompt_tokens": 1959,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 735.2234999998473,
+     "total_ms": 1309.3408999993699,
+     "tokens": 48,
+     "prompt_tokens": 2019,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1127.5660999999673,
+     "total_ms": 1236.7841999985103,
+     "tokens": 34,
+     "prompt_tokens": 4139,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 674.1093000018736,
+     "total_ms": 682.9617000003054,
+     "tokens": 0,
+     "prompt_tokens": 0,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 680.0159000013082,
+     "total_ms": 2618.341600002168,
+     "tokens": 96,
+     "prompt_tokens": 1991,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 662.0436000011978,
+     "total_ms": 1630.7717999989109,
+     "tokens": 81,
+     "prompt_tokens": 1984,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 825.157199997193,
+     "total_ms": 1369.9475999965216,
+     "tokens": 71,
+     "prompt_tokens": 4140,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 400.49899999939953,
+     "total_ms": 2378.54359999983,
+     "tokens": 152,
+     "prompt_tokens": 1984,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 417.42969999904744,
+     "total_ms": 429.77199999950244,
+     "tokens": 0,
+     "prompt_tokens": 0,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 982.7217000020028,
+     "total_ms": 1849.5308999990812,
+     "tokens": 74,
+     "prompt_tokens": 4408,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 815.6798999989405,
+     "total_ms": 1601.3781000001472,
+     "tokens": 65,
+     "prompt_tokens": 1987,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 443.1235999982164,
+     "total_ms": 990.6623999995645,
+     "tokens": 42,
+     "prompt_tokens": 1959,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 400.30400000250665,
+     "total_ms": 805.7626000008895,
+     "tokens": 34,
+     "prompt_tokens": 1960,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 905.2749000002223,
+     "total_ms": 1719.5313999982318,
+     "tokens": 72,
+     "prompt_tokens": 1971,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 656.0742999972717,
+     "total_ms": 2122.7842999978748,
+     "tokens": 100,
+     "prompt_tokens": 1988,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1006.2494999983755,
+     "total_ms": 1215.1092999993125,
+     "tokens": 42,
+     "prompt_tokens": 4408,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 443.0939000012586,
+     "total_ms": 1916.578100001061,
+     "tokens": 74,
+     "prompt_tokens": 1958,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 674.9466000001121,
+     "total_ms": 1175.2683999984583,
+     "tokens": 41,
+     "prompt_tokens": 1993,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 349.74140000122134,
+     "total_ms": 1152.2369000012986,
+     "tokens": 68,
+     "prompt_tokens": 1953,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 359.49299999992945,
+     "total_ms": 1814.9876999996195,
+     "tokens": 114,
+     "prompt_tokens": 1984,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 424.1230000006908,
+     "total_ms": 1001.1871999995492,
+     "tokens": 49,
+     "prompt_tokens": 1971,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 395.7288999990851,
+     "total_ms": 404.84339999966323,
+     "tokens": 0,
+     "prompt_tokens": 0,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 585.4319000027317,
+     "total_ms": 593.7525000008463,
+     "tokens": 0,
+     "prompt_tokens": 0,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 299.58719999922323,
+     "total_ms": 1095.131100002618,
+     "tokens": 59,
+     "prompt_tokens": 3823,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 395.9915000014007,
+     "total_ms": 3795.5282000002626,
+     "tokens": 239,
+     "prompt_tokens": 1960,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 400.64649999840185,
+     "total_ms": 403.3097999999882,
+     "tokens": 0,
+     "prompt_tokens": 0,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 464.79399999952875,
+     "total_ms": 473.6632999993162,
+     "tokens": 0,
+     "prompt_tokens": 0,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 392.1158999983163,
+     "total_ms": 954.1734999984328,
+     "tokens": 42,
+     "prompt_tokens": 1959,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 830.7256000007328,
+     "total_ms": 964.7431999983382,
+     "tokens": 34,
+     "prompt_tokens": 4139,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1009.1143999998167,
+     "total_ms": 1419.0119999984745,
+     "tokens": 48,
+     "prompt_tokens": 4138,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 595.2484999979788,
+     "total_ms": 1128.2772999984445,
+     "tokens": 45,
+     "prompt_tokens": 1968,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 832.1034000000509,
+     "total_ms": 1507.6001999987056,
+     "tokens": 57,
+     "prompt_tokens": 4138,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1098.146899999847,
+     "total_ms": 1423.2655000014347,
+     "tokens": 48,
+     "prompt_tokens": 4408,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 450.7703999988735,
+     "total_ms": 459.8680000017339,
+     "tokens": 0,
+     "prompt_tokens": 0,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 453.00589999897056,
+     "total_ms": 455.6741000014881,
+     "tokens": 0,
+     "prompt_tokens": 0,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 386.09790000191424,
+     "total_ms": 1711.7804000008618,
+     "tokens": 98,
+     "prompt_tokens": 1984,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 393.79360000020824,
+     "total_ms": 1113.2891999986896,
+     "tokens": 58,
+     "prompt_tokens": 1987,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 311.3999999986845,
+     "total_ms": 2865.7196999993175,
+     "tokens": 179,
+     "prompt_tokens": 6614,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1012.5822000009066,
+     "total_ms": 1104.1482000000542,
+     "tokens": 31,
+     "prompt_tokens": 4408,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 448.81810000151745,
+     "total_ms": 1530.17059999911,
+     "tokens": 62,
+     "prompt_tokens": 1958,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 396.6653999996197,
+     "total_ms": 1266.744500000641,
+     "tokens": 69,
+     "prompt_tokens": 1907,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 403.2420000003185,
+     "total_ms": 893.1608999992022,
+     "tokens": 40,
+     "prompt_tokens": 1993,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 395.6789999974717,
+     "total_ms": 868.9463999980944,
+     "tokens": 38,
+     "prompt_tokens": 1961,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 941.7582000023685,
+     "total_ms": 1092.184900000575,
+     "tokens": 36,
+     "prompt_tokens": 4408,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 418.25239999889163,
+     "total_ms": 1921.7029999999795,
+     "tokens": 100,
+     "prompt_tokens": 1988,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1067.8221999987727,
+     "total_ms": 1531.8900000020221,
+     "tokens": 63,
+     "prompt_tokens": 4140,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 646.947099998215,
+     "total_ms": 2119.557399997575,
+     "tokens": 107,
+     "prompt_tokens": 1923,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 398.52260000043316,
+     "total_ms": 1267.5965999987966,
+     "tokens": 58,
+     "prompt_tokens": 2019,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 868.5575999988941,
+     "total_ms": 1304.7864999971353,
+     "tokens": 59,
+     "prompt_tokens": 4138,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 447.4558000001707,
+     "total_ms": 909.28939999867,
+     "tokens": 40,
+     "prompt_tokens": 1993,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 635.1518999981636,
+     "total_ms": 1737.262999999075,
+     "tokens": 87,
+     "prompt_tokens": 1991,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 849.640399999771,
+     "total_ms": 1166.3260000023001,
+     "tokens": 46,
+     "prompt_tokens": 4138,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 587.4659000000975,
+     "total_ms": 1885.8905999986746,
+     "tokens": 85,
+     "prompt_tokens": 1923,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 953.2901000020502,
+     "total_ms": 1284.953599999426,
+     "tokens": 49,
+     "prompt_tokens": 4408,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 965.8548000006704,
+     "total_ms": 1053.0321000005642,
+     "tokens": 31,
+     "prompt_tokens": 4408,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1100.147500001185,
+     "total_ms": 1242.6238000007288,
+     "tokens": 34,
+     "prompt_tokens": 4139,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 438.14710000151535,
+     "total_ms": 447.2883999987971,
+     "tokens": 0,
+     "prompt_tokens": 0,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1234.6491000025708,
+     "total_ms": 1527.8360000011162,
+     "tokens": 35,
+     "prompt_tokens": 4408,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 843.6595000021043,
+     "total_ms": 1029.9106000020402,
+     "tokens": 39,
+     "prompt_tokens": 4138,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 856.7648999996891,
+     "total_ms": 1832.2840999971959,
+     "tokens": 69,
+     "prompt_tokens": 1932,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 825.7663000003959,
+     "total_ms": 1289.8635999990802,
+     "tokens": 48,
+     "prompt_tokens": 4138,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 962.8702999980305,
+     "total_ms": 1379.6480999990308,
+     "tokens": 56,
+     "prompt_tokens": 4138,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 694.978199997422,
+     "total_ms": 1206.4372999993793,
+     "tokens": 41,
+     "prompt_tokens": 1931,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 684.4918999995571,
+     "total_ms": 1269.4172999981674,
+     "tokens": 47,
+     "prompt_tokens": 1931,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 393.7353000001167,
+     "total_ms": 396.42839999942225,
+     "tokens": 0,
+     "prompt_tokens": 0,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 451.62770000024466,
+     "total_ms": 1274.4755999992776,
+     "tokens": 44,
+     "prompt_tokens": 1958,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 973.4157999992021,
+     "total_ms": 2218.4230999991996,
+     "tokens": 122,
+     "prompt_tokens": 4408,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 325.6483000004664,
+     "total_ms": 1450.6321999979264,
+     "tokens": 80,
+     "prompt_tokens": 3825,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 440.08670000039274,
+     "total_ms": 443.4110000001965,
+     "tokens": 0,
+     "prompt_tokens": 0,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1069.3076999996265,
+     "total_ms": 1232.9938000002585,
+     "tokens": 37,
+     "prompt_tokens": 4410,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 438.0998000015097,
+     "total_ms": 2544.197399998666,
+     "tokens": 148,
+     "prompt_tokens": 2019,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 499.3016999978863,
+     "total_ms": 1492.805199999566,
+     "tokens": 85,
+     "prompt_tokens": 1984,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 851.2040000023262,
+     "total_ms": 1362.3918000012054,
+     "tokens": 66,
+     "prompt_tokens": 4138,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 401.75580000141053,
+     "total_ms": 1484.716800001479,
+     "tokens": 78,
+     "prompt_tokens": 1971,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1240.4925000009825,
+     "total_ms": 1370.5353000004834,
+     "tokens": 34,
+     "prompt_tokens": 4408,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 493.99669999911566,
+     "total_ms": 1767.4589999987802,
+     "tokens": 78,
+     "prompt_tokens": 1993,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 981.3178000003973,
+     "total_ms": 1125.3995000006398,
+     "tokens": 35,
+     "prompt_tokens": 4408,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 771.6356000019005,
+     "total_ms": 2101.416000001336,
+     "tokens": 116,
+     "prompt_tokens": 2016,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 432.96819999886793,
+     "total_ms": 3903.610099998332,
+     "tokens": 255,
+     "prompt_tokens": 1923,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 411.366000000271,
+     "total_ms": 942.0519999985117,
+     "tokens": 39,
+     "prompt_tokens": 1931,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 866.5753999994195,
+     "total_ms": 1016.2725000009232,
+     "tokens": 35,
+     "prompt_tokens": 4139,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 553.2994000022882,
+     "total_ms": 556.797600002028,
+     "tokens": 0,
+     "prompt_tokens": 0,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 419.27470000155154,
+     "total_ms": 2313.6500000000524,
+     "tokens": 160,
+     "prompt_tokens": 1960,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 423.7122999984422,
+     "total_ms": 2446.841199998744,
+     "tokens": 168,
+     "prompt_tokens": 1923,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 878.3720999999787,
+     "total_ms": 993.5377000001608,
+     "tokens": 34,
+     "prompt_tokens": 4139,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 446.10630000170204,
+     "total_ms": 1348.5787000026903,
+     "tokens": 63,
+     "prompt_tokens": 1958,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 327.13330000115093,
+     "total_ms": 1081.214000001637,
+     "tokens": 63,
+     "prompt_tokens": 1877,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 326.07239999924786,
+     "total_ms": 1434.5923000000766,
+     "tokens": 90,
+     "prompt_tokens": 1875,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 975.899400000344,
+     "total_ms": 1103.4146000019973,
+     "tokens": 34,
+     "prompt_tokens": 4408,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 402.3214000008011,
+     "total_ms": 2135.789300002216,
+     "tokens": 119,
+     "prompt_tokens": 1958,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 366.4552999980515,
+     "total_ms": 1285.41199999745,
+     "tokens": 62,
+     "prompt_tokens": 1993,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 863.8823000001139,
+     "total_ms": 970.6012999995437,
+     "tokens": 34,
+     "prompt_tokens": 4139,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 703.7999000021955,
+     "total_ms": 893.3458999999857,
+     "tokens": 17,
+     "prompt_tokens": 1977,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1195.1623000022664,
+     "total_ms": 1318.4852000013052,
+     "tokens": 31,
+     "prompt_tokens": 4408,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 569.317499997851,
+     "total_ms": 1333.0210999993142,
+     "tokens": 42,
+     "prompt_tokens": 1961,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 668.6761000019033,
+     "total_ms": 1823.5168999999587,
+     "tokens": 97,
+     "prompt_tokens": 1962,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1129.1009999986272,
+     "total_ms": 1212.8775999990467,
+     "tokens": 31,
+     "prompt_tokens": 4408,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 378.7023999975645,
+     "total_ms": 3351.6390999975556,
+     "tokens": 183,
+     "prompt_tokens": 4369,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 355.0630999998248,
+     "total_ms": 1330.6616999980179,
+     "tokens": 53,
+     "prompt_tokens": 4416,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 418.048200001067,
+     "total_ms": 1206.149400000868,
+     "tokens": 72,
+     "prompt_tokens": 1953,
+     "error": ""
+    }
+   ]
+  },
+  {
+   "concurrency": 4,
+   "requests": 100,
+   "failed": 0,
+   "ttft_p50_ms": 703.1,
+   "ttft_p95_ms": 1443.1,
+   "total_p50_ms": 1595.9,
+   "total_p95_ms": 3242.5,
+   "tpot_p50_ms": 15.5,
+   "requests_per_s": 2.2,
+   "output_tokens_per_s": 134.7,
+   "prompt_tokens_p50": 1977.0,
+   "by_kind": {
+    "knowledge": {
+     "n": 69,
+     "ttft_p50_ms": 595.9103999994113,
+     "ttft_p95_ms": 970.6173000013223
+    },
+    "status": {
+     "n": 31,
+     "ttft_p50_ms": 1174.4485000017448,
+     "ttft_p95_ms": 1589.4381999969482
+    }
+   },
+   "errors": [],
+   "prefix_hit_rate": 0.8767123287671232,
+   "preemptions": 0,
+   "samples": [
+    {
+     "kind": "knowledge",
+     "ttft_ms": 658.4026000018639,
+     "total_ms": 669.7387999993225,
+     "tokens": 0,
+     "prompt_tokens": 0,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 668.9155000021856,
+     "total_ms": 1353.749300000345,
+     "tokens": 53,
+     "prompt_tokens": 1958,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 523.6363000003621,
+     "total_ms": 1621.3163000029454,
+     "tokens": 79,
+     "prompt_tokens": 1961,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 369.9832999991486,
+     "total_ms": 1339.4088999993983,
+     "tokens": 71,
+     "prompt_tokens": 1953,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 670.7777000010537,
+     "total_ms": 2527.0273000023735,
+     "tokens": 113,
+     "prompt_tokens": 1991,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1174.4485000017448,
+     "total_ms": 1671.5255999988585,
+     "tokens": 35,
+     "prompt_tokens": 4408,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1589.4381999969482,
+     "total_ms": 1800.3485999979603,
+     "tokens": 34,
+     "prompt_tokens": 4139,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1653.3304000004136,
+     "total_ms": 1798.4341000010318,
+     "tokens": 35,
+     "prompt_tokens": 4408,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1304.1960999980802,
+     "total_ms": 1595.8995000000868,
+     "tokens": 45,
+     "prompt_tokens": 4140,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 722.4571000006108,
+     "total_ms": 2200.7599999997183,
+     "tokens": 71,
+     "prompt_tokens": 1971,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 763.5798000010254,
+     "total_ms": 1286.2748000006832,
+     "tokens": 42,
+     "prompt_tokens": 1968,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 447.47970000025816,
+     "total_ms": 2323.8517999998294,
+     "tokens": 81,
+     "prompt_tokens": 4417,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1375.0079999990703,
+     "total_ms": 1654.817999999068,
+     "tokens": 39,
+     "prompt_tokens": 4410,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 766.3441000004241,
+     "total_ms": 1025.085000001127,
+     "tokens": 14,
+     "prompt_tokens": 2002,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1089.9680999973498,
+     "total_ms": 1650.8703999970749,
+     "tokens": 65,
+     "prompt_tokens": 4138,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 624.849700001505,
+     "total_ms": 1147.8858000009495,
+     "tokens": 40,
+     "prompt_tokens": 1993,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 510.1074000012886,
+     "total_ms": 1319.649599998229,
+     "tokens": 50,
+     "prompt_tokens": 1931,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 933.2599000008486,
+     "total_ms": 1169.5614000018395,
+     "tokens": 43,
+     "prompt_tokens": 4138,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 605.5381000005582,
+     "total_ms": 3522.8466000007757,
+     "tokens": 159,
+     "prompt_tokens": 1964,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 1016.7138000033447,
+     "total_ms": 8855.818400003045,
+     "tokens": 381,
+     "prompt_tokens": 1964,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 727.4425999967207,
+     "total_ms": 1595.8596999989823,
+     "tokens": 42,
+     "prompt_tokens": 1959,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 707.2330999981205,
+     "total_ms": 922.6750999987416,
+     "tokens": 17,
+     "prompt_tokens": 1977,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 525.1891000007163,
+     "total_ms": 2153.7860999997065,
+     "tokens": 71,
+     "prompt_tokens": 1953,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 495.342599999276,
+     "total_ms": 1775.9236999991117,
+     "tokens": 47,
+     "prompt_tokens": 1877,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1275.9104999968258,
+     "total_ms": 1532.9083999968134,
+     "tokens": 41,
+     "prompt_tokens": 4410,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 511.5552999995998,
+     "total_ms": 1571.6259000000719,
+     "tokens": 50,
+     "prompt_tokens": 1931,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 730.8472000004258,
+     "total_ms": 2386.40949999899,
+     "tokens": 88,
+     "prompt_tokens": 1988,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 444.7402999976475,
+     "total_ms": 993.1704999980866,
+     "tokens": 41,
+     "prompt_tokens": 1993,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 464.6032999989984,
+     "total_ms": 1069.5917999983067,
+     "tokens": 47,
+     "prompt_tokens": 1931,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 434.1789999998582,
+     "total_ms": 2705.425700001797,
+     "tokens": 140,
+     "prompt_tokens": 1962,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 450.55950000096345,
+     "total_ms": 2485.6241999987105,
+     "tokens": 125,
+     "prompt_tokens": 1960,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 675.3442999979598,
+     "total_ms": 684.3005000009725,
+     "tokens": 0,
+     "prompt_tokens": 0,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 331.31979999961914,
+     "total_ms": 1888.3161000012478,
+     "tokens": 68,
+     "prompt_tokens": 4417,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 612.3045999993337,
+     "total_ms": 1595.7381000007445,
+     "tokens": 50,
+     "prompt_tokens": 1864,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1316.6917000016838,
+     "total_ms": 1915.932600000815,
+     "tokens": 41,
+     "prompt_tokens": 4408,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 871.6585999973177,
+     "total_ms": 984.640999999101,
+     "tokens": 34,
+     "prompt_tokens": 4139,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 1006.9648999997298,
+     "total_ms": 2037.486799999897,
+     "tokens": 69,
+     "prompt_tokens": 1932,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 694.4775999982085,
+     "total_ms": 2704.564499999833,
+     "tokens": 101,
+     "prompt_tokens": 1923,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 553.6572000019078,
+     "total_ms": 556.9007000012789,
+     "tokens": 0,
+     "prompt_tokens": 0,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 595.9103999994113,
+     "total_ms": 598.7764999990759,
+     "tokens": 0,
+     "prompt_tokens": 0,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 654.8207000014372,
+     "total_ms": 1247.7638000018487,
+     "tokens": 35,
+     "prompt_tokens": 1968,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 729.4799999981478,
+     "total_ms": 1445.4556999990018,
+     "tokens": 53,
+     "prompt_tokens": 1987,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 946.4131999993697,
+     "total_ms": 1066.8064999990747,
+     "tokens": 34,
+     "prompt_tokens": 4139,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 703.0636000017694,
+     "total_ms": 2495.8040000019537,
+     "tokens": 118,
+     "prompt_tokens": 1864,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 450.5012000008719,
+     "total_ms": 1168.415100000857,
+     "tokens": 42,
+     "prompt_tokens": 1959,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 404.331199999433,
+     "total_ms": 406.94120000262046,
+     "tokens": 0,
+     "prompt_tokens": 0,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 488.68819999916013,
+     "total_ms": 498.03780000002007,
+     "tokens": 0,
+     "prompt_tokens": 0,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 859.6772000018973,
+     "total_ms": 5637.915200000862,
+     "tokens": 255,
+     "prompt_tokens": 1923,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1067.8676999996242,
+     "total_ms": 1193.1293000016012,
+     "tokens": 34,
+     "prompt_tokens": 4139,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1246.4513999984774,
+     "total_ms": 1612.9510999999184,
+     "tokens": 38,
+     "prompt_tokens": 4408,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1305.607999998756,
+     "total_ms": 1501.589100000274,
+     "tokens": 34,
+     "prompt_tokens": 4139,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1443.0752999978722,
+     "total_ms": 2357.1699999993143,
+     "tokens": 73,
+     "prompt_tokens": 4140,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 570.708299997932,
+     "total_ms": 1153.6699999996927,
+     "tokens": 36,
+     "prompt_tokens": 1971,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 429.9300000020594,
+     "total_ms": 3280.841200001305,
+     "tokens": 133,
+     "prompt_tokens": 2016,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 445.9955999991507,
+     "total_ms": 455.125999997108,
+     "tokens": 0,
+     "prompt_tokens": 0,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 452.10120000047027,
+     "total_ms": 1212.9932999996527,
+     "tokens": 42,
+     "prompt_tokens": 1959,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 418.82039999836707,
+     "total_ms": 1148.9724999992177,
+     "tokens": 42,
+     "prompt_tokens": 1961,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 466.34830000039074,
+     "total_ms": 1713.8193999999203,
+     "tokens": 79,
+     "prompt_tokens": 1935,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 452.1835000014107,
+     "total_ms": 1806.3331000012113,
+     "tokens": 72,
+     "prompt_tokens": 1964,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 480.854299999919,
+     "total_ms": 2226.8852000015613,
+     "tokens": 97,
+     "prompt_tokens": 1993,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 427.15490000045975,
+     "total_ms": 2638.0075000015495,
+     "tokens": 125,
+     "prompt_tokens": 1960,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1098.0777999975544,
+     "total_ms": 1278.7417999970785,
+     "tokens": 35,
+     "prompt_tokens": 4408,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 750.3501999999571,
+     "total_ms": 1302.090599998337,
+     "tokens": 42,
+     "prompt_tokens": 1959,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 744.4493000002694,
+     "total_ms": 1586.0979999997653,
+     "tokens": 60,
+     "prompt_tokens": 1977,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 790.1947999998811,
+     "total_ms": 3195.90529999914,
+     "tokens": 126,
+     "prompt_tokens": 2038,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1021.1347000004025,
+     "total_ms": 1134.8002000013366,
+     "tokens": 34,
+     "prompt_tokens": 4139,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 740.6271999971068,
+     "total_ms": 1897.4286999982724,
+     "tokens": 50,
+     "prompt_tokens": 1931,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1331.4409999984491,
+     "total_ms": 1484.2602999997325,
+     "tokens": 36,
+     "prompt_tokens": 4410,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1070.976499999233,
+     "total_ms": 1959.3047999987903,
+     "tokens": 62,
+     "prompt_tokens": 4138,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1050.7921999997052,
+     "total_ms": 1175.868199999968,
+     "tokens": 34,
+     "prompt_tokens": 4139,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 732.999200001359,
+     "total_ms": 3110.9243999999308,
+     "tokens": 118,
+     "prompt_tokens": 1864,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 386.16219999676105,
+     "total_ms": 1802.4552999995649,
+     "tokens": 60,
+     "prompt_tokens": 1977,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1305.1177000015741,
+     "total_ms": 1555.5428000006941,
+     "tokens": 35,
+     "prompt_tokens": 4408,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 506.61240000044927,
+     "total_ms": 510.19069999892963,
+     "tokens": 0,
+     "prompt_tokens": 0,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 948.3392000001913,
+     "total_ms": 957.5417999985802,
+     "tokens": 0,
+     "prompt_tokens": 0,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1563.109099999565,
+     "total_ms": 1822.9105999998865,
+     "tokens": 34,
+     "prompt_tokens": 4139,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 778.6903000014718,
+     "total_ms": 2215.2093000004243,
+     "tokens": 40,
+     "prompt_tokens": 1993,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 505.5538000015076,
+     "total_ms": 720.8314000017708,
+     "tokens": 17,
+     "prompt_tokens": 1977,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1397.898899998836,
+     "total_ms": 1538.7718999991193,
+     "tokens": 34,
+     "prompt_tokens": 4139,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 765.2415999982622,
+     "total_ms": 1605.2178999998432,
+     "tokens": 42,
+     "prompt_tokens": 1959,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 690.9938000026159,
+     "total_ms": 1479.748900001141,
+     "tokens": 45,
+     "prompt_tokens": 2038,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 937.1732999970845,
+     "total_ms": 1342.5422000000253,
+     "tokens": 48,
+     "prompt_tokens": 4138,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 433.88950000007753,
+     "total_ms": 1357.7143999973487,
+     "tokens": 67,
+     "prompt_tokens": 1964,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 1148.7388999994437,
+     "total_ms": 4764.580300001398,
+     "tokens": 208,
+     "prompt_tokens": 1984,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 399.4587000015599,
+     "total_ms": 3242.5137999998697,
+     "tokens": 157,
+     "prompt_tokens": 1875,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 388.8275999997859,
+     "total_ms": 1900.691700000607,
+     "tokens": 82,
+     "prompt_tokens": 2016,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 466.53150000202004,
+     "total_ms": 476.6587000012805,
+     "tokens": 0,
+     "prompt_tokens": 0,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1557.5600000011036,
+     "total_ms": 1847.9686000027868,
+     "tokens": 39,
+     "prompt_tokens": 4410,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 470.43200000189245,
+     "total_ms": 1449.4492000012542,
+     "tokens": 40,
+     "prompt_tokens": 1993,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 743.3382000017446,
+     "total_ms": 2596.8721999997797,
+     "tokens": 91,
+     "prompt_tokens": 1988,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1127.1482999982254,
+     "total_ms": 1298.5355999990134,
+     "tokens": 35,
+     "prompt_tokens": 4408,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 693.3222000006936,
+     "total_ms": 2091.645600001357,
+     "tokens": 72,
+     "prompt_tokens": 1964,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 341.21630000299774,
+     "total_ms": 1844.714599999861,
+     "tokens": 41,
+     "prompt_tokens": 4417,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1502.2458999992523,
+     "total_ms": 1757.6937999983784,
+     "tokens": 35,
+     "prompt_tokens": 4140,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 892.1345999988262,
+     "total_ms": 1863.4205999987898,
+     "tokens": 56,
+     "prompt_tokens": 1993,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 522.1305000013672,
+     "total_ms": 882.7461000000767,
+     "tokens": 29,
+     "prompt_tokens": 1977,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 970.6173000013223,
+     "total_ms": 2299.251299999014,
+     "tokens": 80,
+     "prompt_tokens": 1971,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 541.6986000018369,
+     "total_ms": 2235.373999999865,
+     "tokens": 94,
+     "prompt_tokens": 2038,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1101.4351999983774,
+     "total_ms": 1266.5321999993466,
+     "tokens": 37,
+     "prompt_tokens": 4410,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 469.1718999965815,
+     "total_ms": 1821.5358999987075,
+     "tokens": 88,
+     "prompt_tokens": 1988,
+     "error": ""
+    }
+   ]
+  },
+  {
+   "concurrency": 8,
+   "requests": 100,
+   "failed": 0,
+   "ttft_p50_ms": 964.6,
+   "ttft_p95_ms": 1994.1,
+   "total_p50_ms": 2274.1,
+   "total_p95_ms": 5752.6,
+   "tpot_p50_ms": 25.1,
+   "requests_per_s": 1.8,
+   "output_tokens_per_s": 145.9,
+   "prompt_tokens_p50": 1977.0,
+   "by_kind": {
+    "knowledge": {
+     "n": 75,
+     "ttft_p50_ms": 874.1324000002351,
+     "ttft_p95_ms": 1454.0634999975737
+    },
+    "status": {
+     "n": 25,
+     "ttft_p50_ms": 1811.9990000013786,
+     "ttft_p95_ms": 2230.024600001343
+    }
+   },
+   "errors": [],
+   "prefix_hit_rate": 0.8849051395535651,
+   "preemptions": 0,
+   "samples": [
+    {
+     "kind": "knowledge",
+     "ttft_ms": 1108.4236999995483,
+     "total_ms": 2319.6592000022065,
+     "tokens": 45,
+     "prompt_tokens": 1877,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 2059.37129999802,
+     "total_ms": 2562.148299999535,
+     "tokens": 52,
+     "prompt_tokens": 4138,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 1456.6071999979613,
+     "total_ms": 2581.0855999989144,
+     "tokens": 56,
+     "prompt_tokens": 1971,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 1105.7346999987203,
+     "total_ms": 2895.811499998672,
+     "tokens": 71,
+     "prompt_tokens": 1953,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 1454.0634999975737,
+     "total_ms": 2937.432099999569,
+     "tokens": 72,
+     "prompt_tokens": 1964,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 1452.3649000002479,
+     "total_ms": 3260.1987999987614,
+     "tokens": 80,
+     "prompt_tokens": 2038,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 1453.7692000012612,
+     "total_ms": 3566.7170000015176,
+     "tokens": 93,
+     "prompt_tokens": 1958,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 617.15710000135,
+     "total_ms": 1002.1025000023656,
+     "tokens": 16,
+     "prompt_tokens": 1933,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 694.1240999985894,
+     "total_ms": 697.9659999997239,
+     "tokens": 0,
+     "prompt_tokens": 0,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 656.9582000010996,
+     "total_ms": 666.1475000000792,
+     "tokens": 0,
+     "prompt_tokens": 0,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 516.3530999998329,
+     "total_ms": 2264.540299998771,
+     "tokens": 51,
+     "prompt_tokens": 1958,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 1286.7315000003146,
+     "total_ms": 4964.597900001536,
+     "tokens": 133,
+     "prompt_tokens": 1991,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1647.818699999334,
+     "total_ms": 2274.086699999316,
+     "tokens": 47,
+     "prompt_tokens": 4408,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 681.8051000009291,
+     "total_ms": 1955.3276999977243,
+     "tokens": 40,
+     "prompt_tokens": 1987,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 905.4507999971975,
+     "total_ms": 2059.6667999998317,
+     "tokens": 47,
+     "prompt_tokens": 1931,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 595.5785000005562,
+     "total_ms": 2426.6774999996414,
+     "tokens": 55,
+     "prompt_tokens": 3821,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1395.1537999964785,
+     "total_ms": 1530.9197999995376,
+     "tokens": 34,
+     "prompt_tokens": 4139,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 623.0260000011185,
+     "total_ms": 2333.7787999989814,
+     "tokens": 59,
+     "prompt_tokens": 1971,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 541.2802000028023,
+     "total_ms": 1772.584199999983,
+     "tokens": 45,
+     "prompt_tokens": 1877,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 650.873300000967,
+     "total_ms": 3643.02470000257,
+     "tokens": 99,
+     "prompt_tokens": 1875,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 903.4925000014482,
+     "total_ms": 1254.4780999996874,
+     "tokens": 17,
+     "prompt_tokens": 1977,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1371.6238000015437,
+     "total_ms": 1756.321000000753,
+     "tokens": 44,
+     "prompt_tokens": 4138,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 686.3193999997748,
+     "total_ms": 1566.5990000015881,
+     "tokens": 29,
+     "prompt_tokens": 1968,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 954.7554000018863,
+     "total_ms": 964.7336000016367,
+     "tokens": 0,
+     "prompt_tokens": 0,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 983.6504999984754,
+     "total_ms": 986.3672999999835,
+     "tokens": 0,
+     "prompt_tokens": 0,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 1573.0584999982966,
+     "total_ms": 1582.3404999973718,
+     "tokens": 0,
+     "prompt_tokens": 0,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 652.6712999984738,
+     "total_ms": 2694.0372999997635,
+     "tokens": 45,
+     "prompt_tokens": 1875,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 2150.4514000007475,
+     "total_ms": 3324.2356999980984,
+     "tokens": 65,
+     "prompt_tokens": 4408,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 2004.3556000018725,
+     "total_ms": 2536.3548999994237,
+     "tokens": 36,
+     "prompt_tokens": 4410,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 609.991600002104,
+     "total_ms": 3892.950600002223,
+     "tokens": 77,
+     "prompt_tokens": 1977,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 949.9335000000428,
+     "total_ms": 3579.0582000008726,
+     "tokens": 63,
+     "prompt_tokens": 1987,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1578.9551999987452,
+     "total_ms": 1882.3402000016358,
+     "tokens": 35,
+     "prompt_tokens": 4408,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 681.5692999989551,
+     "total_ms": 8552.86519999936,
+     "tokens": 229,
+     "prompt_tokens": 1923,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 590.120199998637,
+     "total_ms": 1998.1263000008767,
+     "tokens": 42,
+     "prompt_tokens": 1959,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 1259.66740000149,
+     "total_ms": 3836.443000000145,
+     "tokens": 69,
+     "prompt_tokens": 1987,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 1025.9498000013991,
+     "total_ms": 1029.2889999982435,
+     "tokens": 0,
+     "prompt_tokens": 0,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 1024.1885999967053,
+     "total_ms": 1027.3880999993708,
+     "tokens": 0,
+     "prompt_tokens": 0,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 2236.042600001383,
+     "total_ms": 2414.8255000000063,
+     "tokens": 34,
+     "prompt_tokens": 4139,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 2230.024600001343,
+     "total_ms": 2434.3263000009756,
+     "tokens": 37,
+     "prompt_tokens": 4410,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1950.4592000012053,
+     "total_ms": 2115.3984000011405,
+     "tokens": 34,
+     "prompt_tokens": 4139,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 1163.0288999986078,
+     "total_ms": 3821.7478999977175,
+     "tokens": 70,
+     "prompt_tokens": 2019,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 766.1114000002271,
+     "total_ms": 2720.7672000004095,
+     "tokens": 58,
+     "prompt_tokens": 1961,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 919.5293000011588,
+     "total_ms": 928.7149999981921,
+     "tokens": 0,
+     "prompt_tokens": 0,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1735.6385999992199,
+     "total_ms": 2036.4345999987563,
+     "tokens": 35,
+     "prompt_tokens": 4408,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 1186.3386000004539,
+     "total_ms": 4821.975800001383,
+     "tokens": 100,
+     "prompt_tokens": 1988,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 869.2171000002418,
+     "total_ms": 4797.3278999998,
+     "tokens": 118,
+     "prompt_tokens": 1958,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1916.4367000012135,
+     "total_ms": 2059.8441000001912,
+     "tokens": 34,
+     "prompt_tokens": 4139,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1647.3551999988558,
+     "total_ms": 2045.5399999991641,
+     "tokens": 35,
+     "prompt_tokens": 4408,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 1027.1124000028067,
+     "total_ms": 1036.2994999995863,
+     "tokens": 0,
+     "prompt_tokens": 0,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 450.06159999684314,
+     "total_ms": 450.99629999822355,
+     "tokens": 0,
+     "prompt_tokens": 0,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 982.3580999982369,
+     "total_ms": 2611.7739000001166,
+     "tokens": 61,
+     "prompt_tokens": 1907,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 874.1324000002351,
+     "total_ms": 5711.444000000483,
+     "tokens": 145,
+     "prompt_tokens": 1993,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 832.9492000011669,
+     "total_ms": 4518.155400000978,
+     "tokens": 107,
+     "prompt_tokens": 1923,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 643.6742999976559,
+     "total_ms": 652.739199998905,
+     "tokens": 0,
+     "prompt_tokens": 0,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 660.7913000007102,
+     "total_ms": 2897.410300000047,
+     "tokens": 88,
+     "prompt_tokens": 1988,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 655.1037000026554,
+     "total_ms": 1903.0774000020756,
+     "tokens": 56,
+     "prompt_tokens": 1987,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 1039.6936000033747,
+     "total_ms": 5752.559500000643,
+     "tokens": 168,
+     "prompt_tokens": 1923,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 947.6595999985875,
+     "total_ms": 1639.777000000322,
+     "tokens": 42,
+     "prompt_tokens": 1959,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 964.603000000352,
+     "total_ms": 1576.8883999990067,
+     "tokens": 40,
+     "prompt_tokens": 1993,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 935.0730999976804,
+     "total_ms": 1671.0940999982995,
+     "tokens": 46,
+     "prompt_tokens": 1927,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 708.5727999983646,
+     "total_ms": 4857.274199999665,
+     "tokens": 159,
+     "prompt_tokens": 1964,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 961.853599997994,
+     "total_ms": 12631.422499998735,
+     "tokens": 358,
+     "prompt_tokens": 4376,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 810.9683000002406,
+     "total_ms": 5399.590099998022,
+     "tokens": 168,
+     "prompt_tokens": 1923,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1915.5348999993294,
+     "total_ms": 2586.0169999978098,
+     "tokens": 47,
+     "prompt_tokens": 4138,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 1181.3791999993555,
+     "total_ms": 2618.9750999983517,
+     "tokens": 54,
+     "prompt_tokens": 2038,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1857.3600000017905,
+     "total_ms": 2046.2914000017918,
+     "tokens": 36,
+     "prompt_tokens": 4410,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1811.9990000013786,
+     "total_ms": 2073.0609000020195,
+     "tokens": 35,
+     "prompt_tokens": 4408,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 923.3660000027157,
+     "total_ms": 933.0603000016708,
+     "tokens": 0,
+     "prompt_tokens": 0,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 611.140199998772,
+     "total_ms": 2678.3427000009397,
+     "tokens": 66,
+     "prompt_tokens": 1875,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1600.4964999992808,
+     "total_ms": 1779.289099999005,
+     "tokens": 31,
+     "prompt_tokens": 4408,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 1754.8989999995683,
+     "total_ms": 1756.160799999634,
+     "tokens": 38,
+     "prompt_tokens": 1877,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1744.4704000008642,
+     "total_ms": 2744.647799998347,
+     "tokens": 59,
+     "prompt_tokens": 4138,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 645.8401999989292,
+     "total_ms": 9513.293200001499,
+     "tokens": 286,
+     "prompt_tokens": 6772,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 900.8361999985937,
+     "total_ms": 3007.6016999992135,
+     "tokens": 71,
+     "prompt_tokens": 1953,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 1142.4116999987746,
+     "total_ms": 5689.623599999322,
+     "tokens": 145,
+     "prompt_tokens": 1960,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 660.4179999994813,
+     "total_ms": 669.6579999988899,
+     "tokens": 0,
+     "prompt_tokens": 0,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 1020.2941999996256,
+     "total_ms": 2145.853799996985,
+     "tokens": 47,
+     "prompt_tokens": 1931,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1432.1215999989363,
+     "total_ms": 1634.7351000003982,
+     "tokens": 34,
+     "prompt_tokens": 4139,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1699.6097000010195,
+     "total_ms": 2135.1742000006197,
+     "tokens": 34,
+     "prompt_tokens": 4139,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1889.832299999398,
+     "total_ms": 2243.277699999453,
+     "tokens": 34,
+     "prompt_tokens": 4139,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1994.0711000017473,
+     "total_ms": 2280.9196000016527,
+     "tokens": 34,
+     "prompt_tokens": 4139,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 612.7243000009912,
+     "total_ms": 621.8755000008969,
+     "tokens": 0,
+     "prompt_tokens": 0,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 1012.3763000010513,
+     "total_ms": 2517.073700000765,
+     "tokens": 48,
+     "prompt_tokens": 2038,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 977.5028000003658,
+     "total_ms": 3675.97509999905,
+     "tokens": 76,
+     "prompt_tokens": 1971,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1449.2094999986875,
+     "total_ms": 1964.292500000738,
+     "tokens": 34,
+     "prompt_tokens": 4139,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 806.0951000006753,
+     "total_ms": 3297.6845999983198,
+     "tokens": 69,
+     "prompt_tokens": 2019,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 1189.2559000007168,
+     "total_ms": 4091.359800000646,
+     "tokens": 88,
+     "prompt_tokens": 1988,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1952.7944000001298,
+     "total_ms": 2547.167199998512,
+     "tokens": 47,
+     "prompt_tokens": 4138,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 935.6268000010459,
+     "total_ms": 1938.243299999158,
+     "tokens": 46,
+     "prompt_tokens": 1927,
+     "error": ""
+    },
+    {
+     "kind": "status",
+     "ttft_ms": 1388.292099996761,
+     "total_ms": 1563.130499998806,
+     "tokens": 35,
+     "prompt_tokens": 4408,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 745.7641000000876,
+     "total_ms": 2579.6254000015324,
+     "tokens": 72,
+     "prompt_tokens": 1964,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 490.2083999986644,
+     "total_ms": 1989.658499998768,
+     "tokens": 62,
+     "prompt_tokens": 1993,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 489.04429999674903,
+     "total_ms": 7315.228699997533,
+     "tokens": 203,
+     "prompt_tokens": 4212,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 496.02040000172565,
+     "total_ms": 2295.7821000018157,
+     "tokens": 71,
+     "prompt_tokens": 1953,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 550.3227000008337,
+     "total_ms": 554.8443000006955,
+     "tokens": 0,
+     "prompt_tokens": 0,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 995.7294999985606,
+     "total_ms": 4618.134899999859,
+     "tokens": 132,
+     "prompt_tokens": 1991,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 794.7421999997459,
+     "total_ms": 1876.0670000010577,
+     "tokens": 55,
+     "prompt_tokens": 1993,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 546.2346999993315,
+     "total_ms": 1837.0001000002958,
+     "tokens": 84,
+     "prompt_tokens": 1993,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 481.7334999970626,
+     "total_ms": 1657.0400999989943,
+     "tokens": 88,
+     "prompt_tokens": 2019,
+     "error": ""
+    },
+    {
+     "kind": "knowledge",
+     "ttft_ms": 819.8952999991889,
+     "total_ms": 37337.61009999944,
+     "tokens": 2134,
+     "prompt_tokens": 1962,
+     "error": ""
+    }
+   ]
+  }
+ ]
+}
